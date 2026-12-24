@@ -1,0 +1,4190 @@
+{
+ "updated": "2026-12-24",
+ "criteria": [
+  {
+   "id": "money",
+   "name": "Money that holds its value",
+   "about": "Inflation, debt and interest rates",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  },
+  {
+   "id": "safety",
+   "name": "Safe streets and homes",
+   "about": "Crime, policing and public safety",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  },
+  {
+   "id": "finances",
+   "name": "Clean personal finances",
+   "about": "Disclosure, conflicts, unexplained wealth",
+   "a": "Openness",
+   "b": "Free of conflicts"
+  },
+  {
+   "id": "environment",
+   "name": "Cleaner environment",
+   "about": "Air, water, streets and parks",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  },
+  {
+   "id": "nextgen",
+   "name": "The next generation",
+   "about": "Housing, health care, long-run costs",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  },
+  {
+   "id": "middle",
+   "name": "A balanced middle-class life",
+   "about": "Take-home pay, leisure, moving up",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  },
+  {
+   "id": "honesty",
+   "name": "Honesty",
+   "about": "Accuracy, owning mistakes, fair credit",
+   "a": "Accuracy",
+   "b": "Words match actions"
+  },
+  {
+   "id": "freedom",
+   "name": "Freedom",
+   "about": "Speech, religion, and rules people had a say in",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  },
+  {
+   "id": "education",
+   "name": "Education and first jobs",
+   "about": "Schools, training, entry-level work",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  },
+  {
+   "id": "fairness",
+   "name": "Fairness",
+   "about": "Who gains and who loses",
+   "a": "Backs policies",
+   "b": "Acts on them"
+  }
+ ],
+ "people": [
+  {
+   "id": "trump",
+   "name": "Donald Trump",
+   "party": "R",
+   "office": "President",
+   "group": "executive",
+   "term": "Second term, since January 20, 2025",
+   "line": "Strong on crime follow-through and weak on prices, debt and accuracy. His private crypto income is the largest conflict of interest I found in this group.",
+   "best": "Murder is falling fast, unemployment is 4.0%, and he signed a bipartisan permitting law and new training grants.",
+   "worst": "Inflation is 3.7%, the deficit is about $2 trillion, and the Supreme Court struck down two of his largest unilateral actions.",
+   "scores": {
+    "money": {
+     "a": 14,
+     "b": 26,
+     "conf": "high",
+     "note": "Prices rose 3.7% in the year to November and the deficit reached $2.0 trillion. He is adding tariffs and asking for a three-point rate cut, and both would tend to push prices up. War-related fuel costs are part of the story too.",
+     "src": [
+      "bls",
+      "cbo",
+      "fx",
+      "tf301"
+     ],
+     "score": 20
+    },
+    "safety": {
+     "a": 52,
+     "b": 74,
+     "conf": "medium",
+     "note": "Murder fell sharply in 2025 and again in early 2026, and enforcement has been a constant priority. The analyst I rely on does not establish a cause, so I give credit for effort more than for the result.",
+     "src": [
+      "asher"
+     ],
+     "score": 63
+    },
+    "finances": {
+     "a": 36,
+     "b": 8,
+     "conf": "high",
+     "note": "He filed the required disclosure, late in part and with late fees. It lists about $1.4 billion of crypto-related income in 2025 while his administration sets crypto policy.",
+     "src": [
+      "cbs"
+     ],
+     "score": 22
+    },
+    "environment": {
+     "a": 20,
+     "b": 16,
+     "conf": "high",
+     "note": "He left the Paris Agreement, moved to end the federal finding that greenhouse gases endanger health, and signed a law that cut clean energy support. The permitting law could help power lines get built.",
+     "src": [
+      "wtrump",
+      "sen25",
+      "bpc"
+     ],
+     "score": 18
+    },
+    "nextgen": {
+     "a": 28,
+     "b": 32,
+     "conf": "medium",
+     "note": "The 2025 law adds about $3.3 trillion to the debt and CBO expected 11.8 million more uninsured. He proposed housing steps, then declined to sign the bipartisan housing law, which took effect anyway.",
+     "src": [
+      "house25",
+      "wroad",
+      "hw"
+     ],
+     "score": 30
+    },
+    "middle": {
+     "a": 40,
+     "b": 44,
+     "conf": "medium",
+     "note": "CBO put middle-income households $800 to $1,200 a year ahead from the 2025 law. Tariffs take back about $820 of that in 2026.",
+     "src": [
+      "dist",
+      "tf"
+     ],
+     "score": 42
+    },
+    "honesty": {
+     "a": 8,
+     "b": 16,
+     "conf": "high",
+     "note": "He said there is \"no inflation\" when it was 3.7%, and that a rate cut would create a surplus, which the numbers rule out. Fact checkers have documented many such claims.",
+     "src": [
+      "factcheck"
+     ],
+     "score": 12
+    },
+    "freedom": {
+     "a": 26,
+     "b": 30,
+     "conf": "medium",
+     "note": "The Supreme Court ruled that he lacked power to impose emergency tariffs and struck down his birthright citizenship order. Both skipped a vote in Congress. He won other cases on control of agencies.",
+     "src": [
+      "ncc"
+     ],
+     "score": 28
+    },
+    "education": {
+     "a": 50,
+     "b": 46,
+     "conf": "medium",
+     "note": "Students can now use Pell Grants for short job training. His goal of one million apprentices had no published plan as of a December 2025 report.",
+     "src": [
+      "pell",
+      "wm"
+     ],
+     "score": 48
+    },
+    "fairness": {
+     "a": 18,
+     "b": 22,
+     "conf": "high",
+     "note": "CBO found the poorest tenth of households lose about $1,200 a year under the 2025 law while the top tenth gain about $13,600.",
+     "src": [
+      "dist"
+     ],
+     "score": 20
+    }
+   },
+   "money_facts": [
+    "About $2.2 billion of income listed for 2025, including about $1.4 billion tied to crypto.",
+    "Court judgments listed as liabilities, including two owed to E. Jean Carroll. The money judgment in his New York civil fraud case was thrown out in 2025.",
+    "The White House says there are no conflicts of interest."
+   ],
+   "money_view": "The income is disclosed, so its origin is visible. The problem is the overlap: he profits from an industry that his appointees regulate. The sources I read do not show theft, bribery or insider trading.",
+   "policies": [
+    {
+     "title": "Higher tariffs on 14 trading partners",
+     "what": "New import taxes of 15% to 35% on economies accused of overproducing, expected around February 2027.",
+     "cost": "About $130 per household in 2027, or nearly $1,100 counting all current tariffs. The new ones raise about $227 billion over ten years.",
+     "payer": "American importers pay at the border. Much of that reaches shoppers and businesses as higher prices.",
+     "why": "Tariffs can protect specific factories. They have a weak record of shrinking the overall trade gap, because that depends more on saving and borrowing.",
+     "preds": [
+      "t301",
+      "t301w"
+     ],
+     "src": [
+      "tf301",
+      "ap"
+     ]
+    },
+    {
+     "title": "A three-point cut in interest rates",
+     "what": "He wants the Federal Reserve to cut its rate from about 4% to about 1%.",
+     "cost": "I don't know. I found no neutral estimate of the full effect.",
+     "payer": "Savers earn less, and everyone pays if inflation speeds up. Borrowers gain at first.",
+     "why": "Interest was about $1.1 trillion of a deficit near $2 trillion, so even free borrowing would not produce the surplus he describes. The Fed raised rates in December.",
+     "preds": [
+      "rate"
+     ],
+     "src": [
+      "factcheck",
+      "fx"
+     ]
+    }
+   ],
+   "overall": 30
+  },
+  {
+   "id": "vance",
+   "name": "JD Vance",
+   "party": "R",
+   "office": "Vice President",
+   "group": "executive",
+   "term": "Since January 20, 2025",
+   "line": "Leads a worthwhile fight against fraud with numbers nobody can check. His record is mostly the administration's record.",
+   "best": "He took on a real problem, waste in federal benefits, and his wealth has a visible source.",
+   "worst": "He calls disputed figures \"fraud\", and he cast the deciding vote for a law that adds about $3.3 trillion to the debt.",
+   "scores": {
+    "money": {
+     "a": 26,
+     "b": 30,
+     "conf": "medium",
+     "note": "He broke the tie for the 2025 law, which CBO said would add about $3.3 trillion to deficits, and he backs the administration's tariffs. Cutting improper payments would help if the savings are real.",
+     "src": [
+      "sen25",
+      "gaofraud"
+     ],
+     "score": 28
+    },
+    "safety": {
+     "a": 50,
+     "b": 70,
+     "conf": "low",
+     "note": "He supports the same enforcement push as the president. I found little that is separately his.",
+     "src": [
+      "wvance",
+      "asher"
+     ],
+     "score": 60
+    },
+    "finances": {
+     "a": 72,
+     "b": 58,
+     "conf": "medium",
+     "note": "He listed $7.2 million to $26.9 million in assets and $1.25 million to $5.5 million in debts. Book income jumped while he has been in office.",
+     "src": [
+      "vfin"
+     ],
+     "score": 65
+    },
+    "environment": {
+     "a": 24,
+     "b": 20,
+     "conf": "medium",
+     "note": "His tie-breaking vote passed a law that rolled back billions in clean energy credits.",
+     "src": [
+      "sen25"
+     ],
+     "score": 22
+    },
+    "nextgen": {
+     "a": 34,
+     "b": 38,
+     "conf": "medium",
+     "note": "The same law cut Medicaid. He would argue that lower taxes and less fraud leave families better off.",
+     "src": [
+      "sen25",
+      "rand"
+     ],
+     "score": 36
+    },
+    "middle": {
+     "a": 40,
+     "b": 44,
+     "conf": "medium",
+     "note": "Middle-income households gained from the tax law and lost to tariffs.",
+     "src": [
+      "dist",
+      "tf"
+     ],
+     "score": 42
+    },
+    "honesty": {
+     "a": 36,
+     "b": 40,
+     "conf": "medium",
+     "note": "He said his task force found $230 billion of fraud. The total also counts waste and payment errors, and the method is unpublished. He reportedly opposed starting the Iran war in private and defended it in public, which is normal for a vice president but still a gap.",
+     "src": [
+      "gaofraud",
+      "wvance"
+     ],
+     "score": 38
+    },
+    "freedom": {
+     "a": 34,
+     "b": 38,
+     "conf": "low",
+     "note": "He said an immigration officer who killed a U.S. citizen had absolute immunity, which legal experts disputed.",
+     "src": [
+      "wvance"
+     ],
+     "score": 36
+    },
+    "education": {
+     "a": 46,
+     "b": 42,
+     "conf": "low",
+     "note": "The law he helped pass created job-training Pell Grants. I found no education program of his own.",
+     "src": [
+      "pell",
+      "sen25"
+     ],
+     "score": 44
+    },
+    "fairness": {
+     "a": 26,
+     "b": 30,
+     "conf": "medium",
+     "note": "The 2025 law moves income from the poorest tenth to the top tenth, by CBO's figures.",
+     "src": [
+      "dist"
+     ],
+     "score": 28
+    }
+   },
+   "money_facts": [
+    "Assets of $7.2 million to $26.9 million before debts, mostly index funds and cash.",
+    "Royalties from Hillbilly Elegy of $1 million to $5 million in 2025, up from $50,000 to $100,000 in 2024.",
+    "A Schwab credit line and a home mortgage are the listed debts."
+   ],
+   "money_view": "His wealth comes from a bestselling book and venture capital, both visible. The jump in royalties while in office deserves watching. The sources I read do not show theft, bribery or insider trading.",
+   "policies": [
+    {
+     "title": "Task force to eliminate fraud",
+     "what": "A White House group he chairs that looks for fraud across federal benefit programs.",
+     "cost": "I don't know. I found no published budget for it.",
+     "payer": "Taxpayers fund it and gain if the savings are real. Some honest applicants will face slower approvals.",
+     "why": "Improper payments are a real problem, about $186 billion in fiscal 2025. Past efforts moved the number slowly, and this one has not published its method.",
+     "preds": [
+      "fraud",
+      "fraudv"
+     ],
+     "src": [
+      "gaofraud",
+      "rci"
+     ]
+    }
+   ],
+   "overall": 40
+  },
+  {
+   "id": "johnson",
+   "name": "Mike Johnson",
+   "party": "R",
+   "office": "Speaker of the House",
+   "group": "congress",
+   "term": "Speaker until January 3, 2027, when the new House meets",
+   "line": "Passed a huge law with a tiny majority, at a high cost to the debt. Gave ground to the president on oversight.",
+   "best": "He held a razor-thin majority together, helped pass the housing and permitting laws, and has very modest personal wealth.",
+   "worst": "He oversaw a 43-day shutdown and reversed himself on releasing the Epstein files.",
+   "scores": {
+    "money": {
+     "a": 26,
+     "b": 30,
+     "conf": "high",
+     "note": "He steered the 2025 law through the House. CBO put its cost at about $3.3 trillion over ten years, even after large spending cuts.",
+     "src": [
+      "house25"
+     ],
+     "score": 28
+    },
+    "safety": {
+     "a": 50,
+     "b": 66,
+     "conf": "low",
+     "note": "He passed the Laken Riley Act and large increases in border enforcement money. The link to falling crime is unproven.",
+     "src": [
+      "azf",
+      "asher",
+      "house25"
+     ],
+     "score": 58
+    },
+    "finances": {
+     "a": 76,
+     "b": 80,
+     "conf": "medium",
+     "note": "Forbes estimated his net worth at $350,000, with a home, a small pension and savings and no other declared assets.",
+     "src": [
+      "forbes"
+     ],
+     "score": 78
+    },
+    "environment": {
+     "a": 24,
+     "b": 24,
+     "conf": "medium",
+     "note": "The 2025 law cut clean energy funding, and in 2017 he questioned whether people cause climate change.",
+     "src": [
+      "house25",
+      "wjohnson"
+     ],
+     "score": 24
+    },
+    "nextgen": {
+     "a": 38,
+     "b": 42,
+     "conf": "medium",
+     "note": "He passed the bipartisan housing law. He also passed Medicaid cuts that CBO linked to millions losing coverage.",
+     "src": [
+      "wroad",
+      "house25"
+     ],
+     "score": 40
+    },
+    "middle": {
+     "a": 42,
+     "b": 46,
+     "conf": "medium",
+     "note": "Tax relief on tips and overtime helped many workers. The gains for middle earners were small beside those at the top.",
+     "src": [
+      "house25",
+      "dist"
+     ],
+     "score": 44
+    },
+    "honesty": {
+     "a": 34,
+     "b": 38,
+     "conf": "medium",
+     "note": "He called for full release of the Epstein files, then changed position within a week after the president objected. In 2020 he said election claims had \"a lot of merit\" and later said he had never supported claims of massive fraud. He calls this Congress one of the most productive ever, while a Pew analysis found it among the least productive in 40 years.",
+     "src": [
+      "wjohnson",
+      "pbsmj",
+      "azf"
+     ],
+     "score": 36
+    },
+    "freedom": {
+     "a": 40,
+     "b": 40,
+     "conf": "medium",
+     "note": "He has a long record defending religious liberty in court. He also delayed swearing in an elected member for weeks and sent the House home to avoid votes.",
+     "src": [
+      "wjohnson"
+     ],
+     "score": 40
+    },
+    "education": {
+     "a": 52,
+     "b": 50,
+     "conf": "low",
+     "note": "The 2025 law opened Pell Grants to short job training.",
+     "src": [
+      "pell"
+     ],
+     "score": 51
+    },
+    "fairness": {
+     "a": 28,
+     "b": 32,
+     "conf": "high",
+     "note": "By CBO's figures, the law he championed takes from the poorest tenth and gives most to the top tenth.",
+     "src": [
+      "dist"
+     ],
+     "score": 30
+    }
+   },
+   "money_facts": [
+    "Forbes estimated net worth at about $350,000 in October 2025.",
+    "A Shreveport home worth about $600,000 before debt, plus a modest pension and savings account.",
+    "No other assets declared."
+   ],
+   "money_view": "Among the cleanest pictures in this group. The unknown is his mortgage and debt, which the source does not size. Nothing I read suggests theft, bribery or insider trading.",
+   "policies": [
+    {
+     "title": "The 2025 tax and spending law",
+     "what": "Extends the 2017 tax cuts, adds breaks for tips and overtime, and cuts Medicaid, food aid and clean energy.",
+     "cost": "About $3.3 trillion added to deficits over ten years, by CBO's estimate.",
+     "payer": "Future taxpayers through debt, and lower-income households through smaller benefits.",
+     "why": "Supporters expected growth to shrink deficits. Fiscal 2026 went the other way, up 12% to about $2.0 trillion.",
+     "preds": [
+      "def27"
+     ],
+     "src": [
+      "house25",
+      "cbo",
+      "dist"
+     ]
+    },
+    {
+     "title": "Work rules for Medicaid",
+     "what": "Adults covered by the Medicaid expansion must show work or similar activity from January 1, 2027. About 31 states are holding off penalties until mid-2027.",
+     "cost": "It saves federal money. CBO ties about 5.3 million more uninsured people in 2034 to these rules.",
+     "payer": "People who lose coverage, states that must run the checks, and hospitals that treat the uninsured.",
+     "why": "I expect enrollment to fall. I doubt it will raise employment much, because paperwork tends to remove eligible people too.",
+     "preds": [
+      "medenr",
+      "medwork"
+     ],
+     "src": [
+      "medicaid",
+      "rand"
+     ]
+    }
+   ],
+   "overall": 43
+  },
+  {
+   "id": "thune",
+   "name": "John Thune",
+   "party": "R",
+   "office": "Senate Majority Leader",
+   "group": "congress",
+   "term": "Becomes Minority Leader when the new Senate convenes on January 3, 2027",
+   "line": "The steadiest of the Republican leaders here. Resisted pressure to end the filibuster and produced two bipartisan laws, while backing costly tax cuts.",
+   "best": "He kept the 60-vote rule under heavy pressure from his own president and moved permitting and housing laws with votes from both parties.",
+   "worst": "He once warned about tariffs, then urged colleagues to keep them, and he led passage of a $3.3 trillion law.",
+   "scores": {
+    "money": {
+     "a": 32,
+     "b": 38,
+     "conf": "medium",
+     "note": "He led Senate passage of the 2025 law. Faster permitting could lower some energy costs over time.",
+     "src": [
+      "sen25",
+      "thunep"
+     ],
+     "score": 35
+    },
+    "safety": {
+     "a": 50,
+     "b": 62,
+     "conf": "low",
+     "note": "The law he passed added about $350 billion for border and security. I found little specific to local crime.",
+     "src": [
+      "sen25",
+      "asher"
+     ],
+     "score": 56
+    },
+    "finances": {
+     "a": 76,
+     "b": 78,
+     "conf": "medium",
+     "note": "Forbes estimated his net worth at $3 million, made up of a home, a pension and savings.",
+     "src": [
+      "forbes"
+     ],
+     "score": 77
+    },
+    "environment": {
+     "a": 38,
+     "b": 38,
+     "conf": "medium",
+     "note": "He passed the rollback of clean energy credits. The permitting law helps power lines and geothermal but narrows environmental review.",
+     "src": [
+      "sen25",
+      "bpc"
+     ],
+     "score": 38
+    },
+    "nextgen": {
+     "a": 42,
+     "b": 46,
+     "conf": "medium",
+     "note": "The housing law is a real step. The Medicaid cuts and added debt pull the other way.",
+     "src": [
+      "thuneb",
+      "sen25",
+      "rand"
+     ],
+     "score": 44
+    },
+    "middle": {
+     "a": 44,
+     "b": 48,
+     "conf": "medium",
+     "note": "Middle earners gained modestly from the tax law. The permitting law requires data centers to carry their own power costs.",
+     "src": [
+      "dist",
+      "thunep"
+     ],
+     "score": 46
+    },
+    "honesty": {
+     "a": 62,
+     "b": 62,
+     "conf": "medium",
+     "note": "He told his party plainly that the votes to change the filibuster were not there. His shift on tariffs since 2018 is the main mark against him.",
+     "src": [
+      "time",
+      "rollcall",
+      "newsmax",
+      "wthune"
+     ],
+     "score": 62
+    },
+    "freedom": {
+     "a": 56,
+     "b": 60,
+     "conf": "medium",
+     "note": "Keeping the 60-vote rule forces broad agreement before big national changes. He opposed a vote to end emergency tariffs on Canada, which left that power with one person.",
+     "src": [
+      "time",
+      "newsmax"
+     ],
+     "score": 58
+    },
+    "education": {
+     "a": 52,
+     "b": 50,
+     "conf": "low",
+     "note": "He helped pass job-training Pell Grants. I found little else of his in this area.",
+     "src": [
+      "pell",
+      "sen25"
+     ],
+     "score": 51
+    },
+    "fairness": {
+     "a": 30,
+     "b": 34,
+     "conf": "high",
+     "note": "The 2025 law's gains go mostly to the top tenth of households.",
+     "src": [
+      "dist"
+     ],
+     "score": 32
+    }
+   },
+   "money_facts": [
+    "Forbes estimated net worth at about $3 million in October 2025.",
+    "A South Dakota home valued under $600,000, a pension and a government savings account."
+   ],
+   "money_view": "An ordinary picture for someone with a long Senate career. Nothing I read suggests theft, bribery or insider trading.",
+   "policies": [
+    {
+     "title": "Faster permits for energy and building projects",
+     "what": "A law signed in December 2026 that sets deadlines for federal reviews and limits lawsuits.",
+     "cost": "I don't know the total. It authorizes $300 million a year for historic preservation and $20 million a year for local permitting.",
+     "payer": "Mostly developers and utility customers. Communities and environmental groups lose some power to delay projects.",
+     "why": "Permitting delays are real, so this should speed construction. The White House claims large savings per person, which I would not count on. Power demand is rising quickly.",
+     "preds": [
+      "elec"
+     ],
+     "src": [
+      "bpc",
+      "hpac",
+      "thunep"
+     ]
+    },
+    {
+     "title": "Limits on big investors buying houses",
+     "what": "The 2026 housing law stops investors that own 350 or more houses from buying most others, and aims to expand supply.",
+     "cost": "I don't know. I did not find a cost estimate.",
+     "payer": "Large investors lose a market. Some renters may see fewer houses offered for rent.",
+     "why": "Investor limits help some local buyers. Lower prices nationally depend on building more homes, and high interest rates slow that.",
+     "preds": [
+      "starts"
+     ],
+     "src": [
+      "hw",
+      "wroad"
+     ]
+    }
+   ],
+   "overall": 50
+  },
+  {
+   "id": "schumer",
+   "name": "Chuck Schumer",
+   "party": "D",
+   "office": "Senate Minority Leader",
+   "group": "congress",
+   "term": "Becomes Majority Leader in January 2027 and retires when his term ends in 2029",
+   "line": "A long record on climate and industry, and an agenda that does not say how it will be paid for.",
+   "best": "He passed major climate, infrastructure and gun safety laws when he last led the Senate.",
+   "worst": "His party's early agenda could add about $4.1 trillion to deficits, and he has not explained the funding.",
+   "scores": {
+    "money": {
+     "a": 34,
+     "b": 36,
+     "conf": "medium",
+     "note": "Ending tariffs would lower some prices. The wider agenda could add about $4.1 trillion to deficits without offsets, which pushes the other way.",
+     "src": [
+      "crfb",
+      "pbss"
+     ],
+     "score": 35
+    },
+    "safety": {
+     "a": 54,
+     "b": 52,
+     "conf": "low",
+     "note": "He passed the Bipartisan Safer Communities Act as majority leader. Crime is not among the priorities he listed for 2027.",
+     "src": [
+      "wschumer",
+      "pbss"
+     ],
+     "score": 53
+    },
+    "finances": {
+     "a": 66,
+     "b": 58,
+     "conf": "medium",
+     "note": "Forbes estimated his net worth at $7 million, mostly a home and savings. Close relatives work in lobbying for Blackstone and OpenAI, which creates an appearance of conflict.",
+     "src": [
+      "forbes",
+      "wschumer"
+     ],
+     "score": 62
+    },
+    "environment": {
+     "a": 70,
+     "b": 70,
+     "conf": "medium",
+     "note": "He steered the Inflation Reduction Act through the Senate, a major climate law.",
+     "src": [
+      "wschumer"
+     ],
+     "score": 70
+    },
+    "nextgen": {
+     "a": 62,
+     "b": 60,
+     "conf": "medium",
+     "note": "He wants health subsidies restored and children's coverage expanded. Leaving the bill unpaid shifts the cost to the same young people.",
+     "src": [
+      "pbss",
+      "crfb"
+     ],
+     "score": 61
+    },
+    "middle": {
+     "a": 60,
+     "b": 58,
+     "conf": "medium",
+     "note": "Lower tariffs and health premiums would help middle earners. A higher minimum wage lifts pay for some and costs others their jobs.",
+     "src": [
+      "tf301",
+      "cbowage"
+     ],
+     "score": 59
+    },
+    "honesty": {
+     "a": 52,
+     "b": 50,
+     "conf": "medium",
+     "note": "He leads with a stock trading ban after blocking a version in September. He gave reasons at the time: a voter ID rule was attached and the bill skipped the executive branch.",
+     "src": [
+      "cbsstock",
+      "pbss"
+     ],
+     "score": 51
+    },
+    "freedom": {
+     "a": 56,
+     "b": 52,
+     "conf": "low",
+     "note": "He opposed tariffs imposed without Congress. He has not said whether he would weaken the 60-vote rule.",
+     "src": [
+      "pbss",
+      "cfr"
+     ],
+     "score": 54
+    },
+    "education": {
+     "a": 58,
+     "b": 58,
+     "conf": "low",
+     "note": "The CHIPS and Science Act he passed supports industrial jobs. His 2027 list has little on schools or training.",
+     "src": [
+      "wschumer",
+      "pbss"
+     ],
+     "score": 58
+    },
+    "fairness": {
+     "a": 66,
+     "b": 62,
+     "conf": "medium",
+     "note": "Health credits and wages aim help at lower earners. More than $50 billion of the subsidy cost would likely go to better-off households.",
+     "src": [
+      "crfbaca",
+      "cbowage"
+     ],
+     "score": 64
+    }
+   },
+   "money_facts": [
+    "Forbes estimated net worth at about $7 million in October 2025, including a Brooklyn condo worth about $3 million.",
+    "A daughter has lobbied for OpenAI since September 2026, and a son-in-law works in government relations at Blackstone."
+   ],
+   "money_view": "His own finances look ordinary after decades in office. The family lobbying ties are legal and public, but he will be writing rules for AI and finance. Nothing I read suggests theft, bribery or insider trading.",
+   "policies": [
+    {
+     "title": "Bring back larger health insurance credits",
+     "what": "Restores the bigger subsidies for people who buy their own insurance.",
+     "cost": "About $405 billion through 2037, by one estimate. CBO's earlier figure was $350 billion over ten years.",
+     "payer": "Federal taxpayers, through borrowing unless Congress finds offsets.",
+     "why": "CBO expected 3.8 million more people insured, so I am confident it raises coverage. Getting 60 Senate votes and the president's signature is the hard part.",
+     "preds": [
+      "aca",
+      "acaw"
+     ],
+     "src": [
+      "crfb",
+      "becker",
+      "crfbaca"
+     ]
+    },
+    {
+     "title": "Repeal the tariff increases",
+     "what": "Ends the tariffs imposed since 2025.",
+     "cost": "About $1.8 trillion in lost federal revenue through 2037.",
+     "payer": "The Treasury, and so future taxpayers. Shoppers and importers gain.",
+     "why": "Prices on imported goods should ease. A veto is close to certain, and an override needs two-thirds of both chambers.",
+     "preds": [
+      "tarrep"
+     ],
+     "src": [
+      "crfb",
+      "tf301"
+     ]
+    },
+    {
+     "title": "Ban stock trading by top officials",
+     "what": "Stops lawmakers and senior officials from trading individual stocks.",
+     "cost": "I found no estimate. The cost to taxpayers should be small.",
+     "payer": "The officials themselves.",
+     "why": "It removes a real conflict, and both parties say they want it. They disagree over whether officials must sell what they already own.",
+     "preds": [
+      "stockban"
+     ],
+     "src": [
+      "stock",
+      "cbsstock",
+      "pbss"
+     ]
+    }
+   ],
+   "overall": 57
+  },
+  {
+   "id": "jeffries",
+   "name": "Hakeem Jeffries",
+   "party": "D",
+   "office": "House Minority Leader",
+   "group": "congress",
+   "term": "Speaker-designate. The House votes on January 3, 2027",
+   "line": "Offers a clear plan aimed at household costs, with prices missing. Hurt by answering gerrymandering with gerrymandering.",
+   "best": "He helped write the bipartisan First Step Act, and he spells out what he plans to do and when.",
+   "worst": "The first phase of the plan could add about $4.1 trillion to deficits, and he pushed Democratic states to redraw maps for advantage.",
+   "scores": {
+    "money": {
+     "a": 34,
+     "b": 36,
+     "conf": "medium",
+     "note": "Same trade as Schumer: ending tariffs lowers some prices, while about $4.1 trillion of unfunded plans pushes borrowing up.",
+     "src": [
+      "crfb",
+      "pbsj"
+     ],
+     "score": 35
+    },
+    "safety": {
+     "a": 58,
+     "b": 54,
+     "conf": "low",
+     "note": "He was a key sponsor of the First Step Act, a bipartisan sentencing reform. His new agenda mentions violence prevention without detail.",
+     "src": [
+      "wjeffries",
+      "pbsj"
+     ],
+     "score": 56
+    },
+    "finances": {
+     "a": 70,
+     "b": 60,
+     "conf": "medium",
+     "note": "Forbes estimated his net worth at $2 million, mostly his apartment. He relies heavily on finance and real estate donors, which is legal and common.",
+     "src": [
+      "forbes",
+      "wjeffries"
+     ],
+     "score": 65
+    },
+    "environment": {
+     "a": 58,
+     "b": 52,
+     "conf": "low",
+     "note": "He opposed the 2025 clean energy cuts. He has not endorsed the Green New Deal, and he backed pausing New York's congestion charge.",
+     "src": [
+      "house25",
+      "wjeffries"
+     ],
+     "score": 55
+    },
+    "nextgen": {
+     "a": 62,
+     "b": 56,
+     "conf": "medium",
+     "note": "He would reverse Medicaid and food aid cuts and expand children's coverage. The plan leaves the bill to future taxpayers.",
+     "src": [
+      "pbsj",
+      "crfb"
+     ],
+     "score": 59
+    },
+    "middle": {
+     "a": 60,
+     "b": 56,
+     "conf": "medium",
+     "note": "The child tax credit, wages and health costs are all on his list. None has a price or a way to pay attached yet.",
+     "src": [
+      "pbsj"
+     ],
+     "score": 58
+    },
+    "honesty": {
+     "a": 54,
+     "b": 52,
+     "conf": "medium",
+     "note": "He said openly that he no longer supports Medicare for All after years of sponsoring it. His agenda leaves out its cost.",
+     "src": [
+      "wjeffries",
+      "pbsj"
+     ],
+     "score": 53
+    },
+    "freedom": {
+     "a": 56,
+     "b": 42,
+     "conf": "medium",
+     "note": "He backs voting rights law and an end to emergency-style budget cuts. He also led a drive to redraw congressional maps for party gain, which weakens voters' choice. Republican states did the same first.",
+     "src": [
+      "pbsj",
+      "wjeffries"
+     ],
+     "score": 49
+    },
+    "education": {
+     "a": 50,
+     "b": 46,
+     "conf": "low",
+     "note": "The agenda I read says little about schools, training or entry-level jobs. CBO expects a $17 minimum wage to cut some low-wage jobs.",
+     "src": [
+      "pbsj",
+      "cbowage"
+     ],
+     "score": 48
+    },
+    "fairness": {
+     "a": 64,
+     "b": 60,
+     "conf": "medium",
+     "note": "Most of his agenda is aimed at lower earners, by restoring food aid and Medicaid and raising the wage floor.",
+     "src": [
+      "pbsj",
+      "crfb"
+     ],
+     "score": 62
+    }
+   },
+   "money_facts": [
+    "Forbes estimated net worth at about $2 million in October 2025. His apartment is the largest asset.",
+    "About $1.1 million in 2019 and 2020 campaign money came from finance, real estate and insurance."
+   ],
+   "money_view": "His personal wealth has a clear source. The donor mix is the thing to watch when his House writes finance and housing bills. Nothing I read suggests theft, bribery or insider trading.",
+   "policies": [
+    {
+     "title": "Raise the federal minimum wage",
+     "what": "The first increase since 2009. No figure has been named, so I use CBO's study of a $17 wage.",
+     "cost": "About $46 billion added to deficits over ten years, in CBO's 2023 study.",
+     "payer": "Employers and their customers, plus workers whose jobs disappear.",
+     "why": "CBO expected raises for 8.9 million workers, 400,000 fewer people in poverty, and about 700,000 fewer jobs. A smaller increase would soften both effects.",
+     "preds": [
+      "wage"
+     ],
+     "src": [
+      "cbowage",
+      "pbsj"
+     ]
+    },
+    {
+     "title": "Undo the Medicaid and food aid cuts",
+     "what": "Reverses the health and SNAP parts of the 2025 law.",
+     "cost": "About $1.6 trillion for health and $250 billion for food aid through 2037.",
+     "payer": "Federal taxpayers, through borrowing unless other taxes rise.",
+     "why": "It would restore coverage. The president signed those cuts, so I see almost no path to his signature on a full reversal.",
+     "preds": [
+      "undo"
+     ],
+     "src": [
+      "crfb",
+      "pbsj"
+     ]
+    },
+    {
+     "title": "Cap insulin at $35 a month",
+     "what": "A price cap for patients. The report I read does not spell out who is covered.",
+     "cost": "I don't know. I found no current estimate.",
+     "payer": "Insurers first, then everyone who pays premiums, by a small amount.",
+     "why": "It is simple and popular, so it is one of the likelier items here to become law.",
+     "preds": [
+      "insulin"
+     ],
+     "src": [
+      "pbsj"
+     ]
+    }
+   ],
+   "overall": 54
+  },
+  {
+   "id": "jordan",
+   "name": "Jim Jordan",
+   "party": "R",
+   "office": "House Judiciary Chair",
+   "group": "congress",
+   "term": "Becomes House Minority Leader in January 2027",
+   "line": "Consistent about smaller government in words. His vote for the 2025 law cuts against his balanced-budget message.",
+   "best": "He is open about what he believes, has modest finances, and has pressed agencies on surveillance and speech.",
+   "worst": "He campaigns on a balanced budget and voted for a law that adds about $3.3 trillion to deficits.",
+   "scores": {
+    "money": {
+     "a": 40,
+     "b": 34,
+     "conf": "medium",
+     "note": "He calls for spending cuts and a balanced budget. He supported the 2025 law, which CBO said adds about $3.3 trillion to deficits.",
+     "src": [
+      "epoch",
+      "house25"
+     ],
+     "score": 37
+    },
+    "safety": {
+     "a": 50,
+     "b": 58,
+     "conf": "low",
+     "note": "He has pushed immigration enforcement as Judiciary chair. I found no clear link to local crime results.",
+     "src": [
+      "epoch",
+      "asher"
+     ],
+     "score": 54
+    },
+    "finances": {
+     "a": 78,
+     "b": 80,
+     "conf": "medium",
+     "note": "His filing lists $258,000 to $845,000 in assets, not counting homes, and no debts.",
+     "src": [
+      "jfin",
+      "cap"
+     ],
+     "score": 79
+    },
+    "environment": {
+     "a": 18,
+     "b": 18,
+     "conf": "medium",
+     "note": "He voted to stop the EPA from regulating greenhouse gases and against renewable energy credits.",
+     "src": [
+      "wjordan"
+     ],
+     "score": 18
+    },
+    "nextgen": {
+     "a": 32,
+     "b": 32,
+     "conf": "medium",
+     "note": "He opposed the Affordable Care Act and backed the Medicaid cuts. He favors choice and price competition in health care.",
+     "src": [
+      "epoch",
+      "breit"
+     ],
+     "score": 32
+    },
+    "middle": {
+     "a": 38,
+     "b": 38,
+     "conf": "low",
+     "note": "He relies on lower taxes and less regulation to lift pay. Middle earners gained modestly from the 2025 law.",
+     "src": [
+      "breit",
+      "dist"
+     ],
+     "score": 38
+    },
+    "honesty": {
+     "a": 38,
+     "b": 42,
+     "conf": "medium",
+     "note": "He has disputed the 2020 election result. He reversed himself on requiring warrants for surveillance after voting for them in 2024.",
+     "src": [
+      "epoch"
+     ],
+     "score": 40
+    },
+    "freedom": {
+     "a": 50,
+     "b": 42,
+     "conf": "medium",
+     "note": "He investigated government pressure on speech, a real concern. His committee also sent subpoenas and legal threats to researchers and student interns, which can chill speech.",
+     "src": [
+      "wjordan"
+     ],
+     "score": 46
+    },
+    "education": {
+     "a": 48,
+     "b": 44,
+     "conf": "low",
+     "note": "He supports school choice and voted for the law that created job-training grants.",
+     "src": [
+      "breit",
+      "pell"
+     ],
+     "score": 46
+    },
+    "fairness": {
+     "a": 26,
+     "b": 28,
+     "conf": "medium",
+     "note": "He backed a law whose gains go mostly to the top tenth, and he wants stricter work rules for aid.",
+     "src": [
+      "dist",
+      "breit"
+     ],
+     "score": 27
+    }
+   },
+   "money_facts": [
+    "Assets of $258,000 to $845,000, not counting homes, in his 2025 filing.",
+    "No debts listed.",
+    "One stock trade disclosed since January 2025, and he voted for the July 2026 bill to restrict trading."
+   ],
+   "money_view": "Modest for someone in Congress since 2007. Some websites claim he is worth $30 million, which his filing does not support. Nothing I read suggests theft, bribery or insider trading.",
+   "policies": [
+    {
+     "title": "Balance the budget with tax and spending cuts",
+     "what": "Lower taxes, less regulation and lower federal spending.",
+     "cost": "I don't know. I found no detailed plan to price.",
+     "payer": "People who use federal programs, if spending falls enough to cover the tax cuts.",
+     "why": "The deficit is about $2.0 trillion. Cutting taxes first makes balance harder, and he will lead a minority without control of the floor.",
+     "preds": [
+      "balance",
+      "veto"
+     ],
+     "src": [
+      "pbsjj",
+      "breit",
+      "epoch",
+      "cbo"
+     ]
+    }
+   ],
+   "overall": 42
+  },
+  {
+   "id": "xi",
+   "name": "Xi Jinping",
+   "party": "W",
+   "country": "China",
+   "office": "President of China",
+   "group": "world",
+   "term": "Party leader since 2012, president since 2013",
+   "line": "Steady prices and a huge build-out of clean power, under a system that jails critics and blocks anyone from checking its claims.",
+   "best": "Prices are stable, and China built more clean power than coal power in capacity terms.",
+   "worst": "His campaign in Xinjiang put an estimated 1.8 million people, mostly Uyghurs, in camps.",
+   "scores": {
+    "money": {
+     "a": 58,
+     "b": 54,
+     "conf": "medium",
+     "note": "Prices rose just 0.6% in the year to November. That is partly weak demand after the property slump, which his own crackdown on developers fed.",
+     "src": [
+      "infl",
+      "cn27",
+      "wxi"
+     ],
+     "score": 56
+    },
+    "safety": {
+     "a": 32,
+     "b": 28,
+     "conf": "medium",
+     "note": "China reports very little murder, though the latest figure is from 2020 and is the government's own. Mass detention without fair trials makes the state itself a danger to many people.",
+     "src": [
+      "hom",
+      "wxi"
+     ],
+     "score": 30
+    },
+    "finances": {
+     "a": 8,
+     "b": 28,
+     "conf": "medium",
+     "note": "China ranks 76th on the 2025 corruption index. I found no public list of his assets. Bloomberg reported large business interests in his extended family in 2012, with no evidence that he stepped in to help them. China then blocked the site.",
+     "src": [
+      "wxi",
+      "cpi25"
+     ],
+     "score": 18
+    },
+    "environment": {
+     "a": 56,
+     "b": 48,
+     "conf": "medium",
+     "note": "Renewables reached nearly 60% of power capacity in 2025. China also opened about 78 gigawatts of coal plants that year, and emissions from power rose again in early 2026.",
+     "src": [
+      "icn",
+      "ccpi"
+     ],
+     "score": 52
+    },
+    "nextgen": {
+     "a": 54,
+     "b": 50,
+     "conf": "medium",
+     "note": "He made ending extreme poverty a goal, and China says nearly 100 million people were lifted out. Some experts say the poverty line used was too low.",
+     "src": [
+      "wxi"
+     ],
+     "score": 52
+    },
+    "middle": {
+     "a": 48,
+     "b": 44,
+     "conf": "medium",
+     "note": "The 2027 plan promises higher incomes and jobs but sets no numbers. The property slump hurt family savings.",
+     "src": [
+      "cn27",
+      "wxi"
+     ],
+     "score": 46
+    },
+    "honesty": {
+     "a": 12,
+     "b": 28,
+     "conf": "medium",
+     "note": "Censorship and surveillance grew under him, so his claims cannot be freely checked inside China.",
+     "src": [
+      "wxi",
+      "rsf"
+     ],
+     "score": 20
+    },
+    "freedom": {
+     "a": 4,
+     "b": 4,
+     "conf": "high",
+     "note": "Freedom House gives China 9 points of 100, and it ranks 178th for press freedom. He removed the limit on presidential terms in 2018.",
+     "src": [
+      "fh",
+      "rsf",
+      "wxi"
+     ],
+     "score": 4
+    },
+    "education": {
+     "a": 48,
+     "b": 44,
+     "conf": "low",
+     "note": "He cracked down on private tutoring, which was meant to ease costs for families. I found no clear evidence of the result.",
+     "src": [
+      "wxi"
+     ],
+     "score": 46
+    },
+    "fairness": {
+     "a": 24,
+     "b": 16,
+     "conf": "medium",
+     "note": "Poverty relief reached many rural families. The treatment of Uyghurs is among the gravest abuses in this group.",
+     "src": [
+      "wxi"
+     ],
+     "score": 20
+    }
+   },
+   "money_facts": [
+    "I found no public declaration of his wealth.",
+    "Bloomberg reported in 2012 that relatives, including his sister, had large business interests. It found no evidence that he had helped them.",
+    "The 2016 Panama Papers named his brother-in-law, who had held two offshore companies."
+   ],
+   "money_view": "The secrecy is the problem. He runs a campaign against corruption while the public cannot see his own finances. The sources I read do not show that he took money.",
+   "policies": [
+    {
+     "title": "Shift growth toward shoppers and jobs",
+     "what": "The 2027 plan puts home demand, incomes, jobs and a steadier property market first.",
+     "cost": "I don't know. The plan gives no spending figures.",
+     "payer": "I don't know. It points to looser money, which usually costs savers.",
+     "why": "The diagnosis is right. China has announced similar shifts before, and this one sets no targets to be judged by.",
+     "preds": [
+      "cn27"
+     ],
+     "src": [
+      "cn27"
+     ]
+    }
+   ],
+   "overall": 34
+  },
+  {
+   "id": "modi",
+   "name": "Narendra Modi",
+   "party": "W",
+   "country": "India",
+   "office": "Prime Minister of India",
+   "group": "world",
+   "term": "Since May 2014",
+   "line": "Fast growth and real gains in basic services, alongside weaker checks on power and too few jobs for the young.",
+   "best": "The economy grew 7.9% in the July to September quarter, and toilets and cooking gas reached many poor homes.",
+   "worst": "Researchers describe democratic backsliding, and nearly one in five young city workers is unemployed.",
+   "scores": {
+    "money": {
+     "a": 44,
+     "b": 40,
+     "conf": "medium",
+     "note": "Growth is strong, but prices rose 6.2% in the year to November.",
+     "src": [
+      "injobs",
+      "infl"
+     ],
+     "score": 42
+    },
+    "safety": {
+     "a": 46,
+     "b": 38,
+     "conf": "medium",
+     "note": "The murder rate is moderate at 2.7 per 100,000. He was criticized for his lack of response when ethnic violence in Manipur killed nearly 100 people in its first month.",
+     "src": [
+      "hom",
+      "wmodi"
+     ],
+     "score": 42
+    },
+    "finances": {
+     "a": 68,
+     "b": 40,
+     "conf": "medium",
+     "note": "His own declared wealth is small. His party received more than half of the money given through anonymous election bonds, a system it created and the Supreme Court struck down in 2024.",
+     "src": [
+      "modiaff",
+      "bonds"
+     ],
+     "score": 54
+    },
+    "environment": {
+     "a": 56,
+     "b": 56,
+     "conf": "medium",
+     "note": "India ranks 23rd on climate, down 13 places in a year. Sanitation cover rose from 39% to 84% between 2014 and 2018, although fewer people used the toilets than planned.",
+     "src": [
+      "ccpi",
+      "wmodi"
+     ],
+     "score": 56
+    },
+    "nextgen": {
+     "a": 56,
+     "b": 52,
+     "conf": "medium",
+     "note": "The World Health Organization credited the sanitation drive with averting at least 180,000 deaths by 2018. His government cut health and social spending in its early years.",
+     "src": [
+      "wmodi"
+     ],
+     "score": 54
+    },
+    "middle": {
+     "a": 48,
+     "b": 44,
+     "conf": "medium",
+     "note": "Growth is lifting incomes, but factory work has shrunk from 16% of the economy in 2015 to 13%.",
+     "src": [
+      "injobs"
+     ],
+     "score": 46
+    },
+    "honesty": {
+     "a": 42,
+     "b": 38,
+     "conf": "low",
+     "note": "I found no systematic check of his claims. Defending anonymous political money sits badly with promises of clean government.",
+     "src": [
+      "bonds"
+     ],
+     "score": 40
+    },
+    "freedom": {
+     "a": 26,
+     "b": 22,
+     "conf": "high",
+     "note": "India ranks 157th for press freedom and is rated partly free, with 63 points of 100. Several studies describe weaker courts, media and rights.",
+     "src": [
+      "rsf",
+      "fh",
+      "wmodi"
+     ],
+     "score": 24
+    },
+    "education": {
+     "a": 44,
+     "b": 34,
+     "conf": "medium",
+     "note": "Youth unemployment in cities is near 19%. A leaked medical school exam led to the largest student protests in years and the education minister's resignation in 2026.",
+     "src": [
+      "injobs",
+      "wmodi"
+     ],
+     "score": 39
+    },
+    "fairness": {
+     "a": 40,
+     "b": 36,
+     "conf": "medium",
+     "note": "Services for poor families improved. A 2019 citizenship law and the violence around it left many Muslims less secure.",
+     "src": [
+      "wmodi"
+     ],
+     "score": 38
+    }
+   },
+   "money_facts": [
+    "His 2024 election affidavit lists about 30.2 million rupees, almost all in bank deposits, and no house or land.",
+    "His party received about 65.7 billion rupees in election bonds through April 2023, more than half of the total."
+   ],
+   "money_view": "His personal finances look modest and open. The conflict is at party level, where donors could give without the public knowing. The sources I read do not show that he took money.",
+   "policies": [
+    {
+     "title": "Four new labour codes",
+     "what": "Replaces a long list of older labour laws with four codes on pay, safety, social security and relations at work.",
+     "cost": "I don't know. I found no neutral estimate.",
+     "payer": "Employers face new rules on pay. Workers may lose some protection from layoffs.",
+     "why": "Simpler rules could help hiring. The start date for full use was still unclear in the source I read, so I can't judge results yet.",
+     "preds": [
+      "in27"
+     ],
+     "src": [
+      "incodes"
+     ]
+    }
+   ],
+   "overall": 44
+  },
+  {
+   "id": "putin",
+   "name": "Vladimir Putin",
+   "party": "W",
+   "country": "Russia",
+   "office": "President of Russia",
+   "group": "world",
+   "term": "In power as president or prime minister since 1999",
+   "line": "He launched a full-scale invasion of Ukraine and is cutting services at home to pay for it.",
+   "best": "Russia's economy has kept working under heavy sanctions.",
+   "worst": "The invasion of Ukraine, jailed opponents and a budget that puts weapons ahead of people.",
+   "scores": {
+    "money": {
+     "a": 16,
+     "b": 20,
+     "conf": "high",
+     "note": "Prices rose 7.3% in the year to November. The 2026 deficit is about twice the plan, and taxes went up.",
+     "src": [
+      "infl",
+      "rubud"
+     ],
+     "score": 18
+    },
+    "safety": {
+     "a": 10,
+     "b": 6,
+     "conf": "high",
+     "note": "He ordered the invasion of Ukraine. The International Criminal Court issued a warrant for his arrest in 2023 over alleged war crimes involving children. He has not been tried. Russia's own murder rate is 7.8 per 100,000.",
+     "src": [
+      "wputin",
+      "hom"
+     ],
+     "score": 8
+    },
+    "finances": {
+     "a": 8,
+     "b": 12,
+     "conf": "medium",
+     "note": "His declared income and assets are small. The Panama Papers named close associates with offshore companies but not him, and there is no agreed figure for his wealth.",
+     "src": [
+      "wputin"
+     ],
+     "score": 10
+    },
+    "environment": {
+     "a": 16,
+     "b": 20,
+     "conf": "medium",
+     "note": "Russia ranks 64th on climate, and he has doubted that people cause climate change.",
+     "src": [
+      "ccpi",
+      "wputin"
+     ],
+     "score": 18
+    },
+    "nextgen": {
+     "a": 14,
+     "b": 14,
+     "conf": "medium",
+     "note": "The 2027 budget cuts non-military spending by 8.7% while defense takes 6.9% of the economy.",
+     "src": [
+      "rubud"
+     ],
+     "score": 14
+    },
+    "middle": {
+     "a": 16,
+     "b": 20,
+     "conf": "medium",
+     "note": "Families face higher taxes and fast-rising prices.",
+     "src": [
+      "rubud",
+      "infl"
+     ],
+     "score": 18
+    },
+    "honesty": {
+     "a": 6,
+     "b": 10,
+     "conf": "high",
+     "note": "Criticizing the war is a crime, so his claims cannot be freely checked. He denied responsibility for flight MH17, which Russian-backed rebels shot down.",
+     "src": [
+      "wputin"
+     ],
+     "score": 8
+    },
+    "freedom": {
+     "a": 2,
+     "b": 2,
+     "conf": "high",
+     "note": "More than 4,000 people had been prosecuted for criticizing the war by December 2022. Russia scores 12 of 100 for freedom and ranks 172nd for the press.",
+     "src": [
+      "wputin",
+      "fh",
+      "rsf"
+     ],
+     "score": 2
+    },
+    "education": {
+     "a": 26,
+     "b": 26,
+     "conf": "low",
+     "note": "I found no school figures. The cut to non-military spending makes better funding unlikely.",
+     "src": [
+      "rubud"
+     ],
+     "score": 26
+    },
+    "fairness": {
+     "a": 12,
+     "b": 12,
+     "conf": "medium",
+     "note": "Ordinary people carry the war's cost through taxes, prices and lives.",
+     "src": [
+      "rubud",
+      "wputin"
+     ],
+     "score": 12
+    }
+   },
+   "money_facts": [
+    "He declared income of 3.6 million rubles for 2012.",
+    "The 2016 Panama Papers did not contain his name. They showed that three close associates had offshore companies.",
+    "He denied any involvement."
+   ],
+   "money_view": "I do not trust the official figures, because nobody independent inside Russia can check them. That is a judgment about secrecy. The sources I read do not prove what he owns.",
+   "policies": [
+    {
+     "title": "A war budget for 2027",
+     "what": "Defense gets about 17.2 trillion rubles, or 6.9% of the economy.",
+     "cost": "About 17.2 trillion rubles for defense in 2027.",
+     "payer": "Russian households, through higher taxes and an 8.7% cut in other spending.",
+     "why": "It can keep the war going. I see no way it makes life better for Russians or Ukrainians.",
+     "preds": [
+      "ru27"
+     ],
+     "src": [
+      "rubud"
+     ]
+    }
+   ],
+   "overall": 13
+  },
+  {
+   "id": "macron",
+   "name": "Emmanuel Macron",
+   "party": "W",
+   "country": "France",
+   "office": "President of France",
+   "group": "world",
+   "term": "Since May 2017, final term",
+   "line": "Open about his money and firm on rights and climate, but he leaves large deficits and a habit of passing budgets without a vote.",
+   "best": "France ranks 21st on climate and 25th for press freedom, and his finances are published.",
+   "worst": "The deficit is 5.4% of output, and the last budget passed without a vote by lawmakers.",
+   "scores": {
+    "money": {
+     "a": 36,
+     "b": 28,
+     "conf": "high",
+     "note": "Prices rose 3.1%. The deficit was 5.4% of output in 2026, with a target of 5.0% for 2027.",
+     "src": [
+      "infl",
+      "frbud"
+     ],
+     "score": 32
+    },
+    "safety": {
+     "a": 60,
+     "b": 60,
+     "conf": "low",
+     "note": "The murder rate is low at 1.3 per 100,000. I found little that ties it to him.",
+     "src": [
+      "hom"
+     ],
+     "score": 60
+    },
+    "finances": {
+     "a": 84,
+     "b": 76,
+     "conf": "high",
+     "note": "His income and investments are published in the Official Journal and checked by a watchdog, whose verdict is due by the end of January.",
+     "src": [
+      "frwealth"
+     ],
+     "score": 80
+    },
+    "environment": {
+     "a": 62,
+     "b": 60,
+     "conf": "medium",
+     "note": "France ranks 21st on climate. He backed renewables and a revival of nuclear power.",
+     "src": [
+      "ccpi",
+      "wmacron"
+     ],
+     "score": 61
+    },
+    "nextgen": {
+     "a": 52,
+     "b": 48,
+     "conf": "medium",
+     "note": "Raising the retirement age from 62 to 64 eases the bill left to the young. The deficits add to it.",
+     "src": [
+      "wmacron",
+      "frbud"
+     ],
+     "score": 50
+    },
+    "middle": {
+     "a": 50,
+     "b": 46,
+     "conf": "medium",
+     "note": "He loosened labor law and cut some taxes. The yellow vest protests showed how many workers felt squeezed.",
+     "src": [
+      "wmacron"
+     ],
+     "score": 48
+    },
+    "honesty": {
+     "a": 54,
+     "b": 46,
+     "conf": "low",
+     "note": "I found no systematic check of his claims. He banned lawmakers from hiring relatives in 2017.",
+     "src": [
+      "wmacron"
+     ],
+     "score": 50
+    },
+    "freedom": {
+     "a": 66,
+     "b": 54,
+     "conf": "medium",
+     "note": "France scores 89 of 100 for freedom and he put abortion rights in the constitution. His governments repeatedly passed budgets without a vote.",
+     "src": [
+      "fh",
+      "rsf",
+      "wmacron",
+      "frbud"
+     ],
+     "score": 60
+    },
+    "education": {
+     "a": 50,
+     "b": 50,
+     "conf": "low",
+     "note": "I don't know. I found no clear evidence either way, so this sits at the midpoint.",
+     "src": [
+      "wmacron"
+     ],
+     "score": 50
+    },
+    "fairness": {
+     "a": 42,
+     "b": 42,
+     "conf": "medium",
+     "note": "He replaced the wealth tax with a narrower one on property, which favored people with investments.",
+     "src": [
+      "wmacron"
+     ],
+     "score": 42
+    }
+   },
+   "money_facts": [
+    "He declared 968,202 euros of income since May 2022, mostly his salary and expenses.",
+    "He lists two investment funds worth about 472,000 euros together."
+   ],
+   "money_view": "This is what open finances should look like. The sources I read show no conflict.",
+   "policies": [
+    {
+     "title": "The 2027 budget",
+     "what": "Aims to bring the deficit from 5.4% of output to 5.0%.",
+     "cost": "I don't know the size of each cut or tax rise. The source gives only the overall target.",
+     "payer": "I don't know the split between taxpayers and services.",
+     "why": "The target is modest, but he leaves office in 2027 and the next president may change course.",
+     "preds": [
+      "fr27"
+     ],
+     "src": [
+      "frbud"
+     ]
+    }
+   ],
+   "overall": 53
+  },
+  {
+   "id": "merz",
+   "name": "Friedrich Merz",
+   "party": "W",
+   "country": "Germany",
+   "office": "Chancellor of Germany",
+   "group": "world",
+   "term": "Since May 2025",
+   "line": "Leads a free and well-run country. He reversed a core promise on debt within weeks of the election, and his main reforms are late.",
+   "best": "Germany ranks 10th on low corruption and 14th for press freedom, and money is set aside for infrastructure and green energy.",
+   "worst": "He campaigned on leaving the debt rule alone, then agreed to loosen it before taking office.",
+   "scores": {
+    "money": {
+     "a": 48,
+     "b": 46,
+     "conf": "medium",
+     "note": "Prices rose 2.7%, and the economy grew 1.1% over the past year. He opened the door to unlimited borrowing for defense.",
+     "src": [
+      "infl",
+      "dereform",
+      "wmerz"
+     ],
+     "score": 47
+    },
+    "safety": {
+     "a": 66,
+     "b": 64,
+     "conf": "low",
+     "note": "The murder rate is under 1 per 100,000. I found little that ties it to him.",
+     "src": [
+      "hom"
+     ],
+     "score": 65
+    },
+    "finances": {
+     "a": 64,
+     "b": 66,
+     "conf": "low",
+     "note": "His wealth comes from visible work as a lawyer and board member, including at BlackRock's German arm. I found no full public list of his assets.",
+     "src": [
+      "wmerz"
+     ],
+     "score": 65
+    },
+    "environment": {
+     "a": 46,
+     "b": 46,
+     "conf": "medium",
+     "note": "A 500 billion euro fund covers infrastructure and green energy. He has called climate overrated as a topic, and Germany fell six places to 22nd.",
+     "src": [
+      "wmerz",
+      "ccpi"
+     ],
+     "score": 46
+    },
+    "nextgen": {
+     "a": 52,
+     "b": 38,
+     "conf": "medium",
+     "note": "Pension subsidies cost 127 billion euros in 2025. The reform that would slow them has slipped to 2027.",
+     "src": [
+      "dereform"
+     ],
+     "score": 45
+    },
+    "middle": {
+     "a": 54,
+     "b": 42,
+     "conf": "medium",
+     "note": "A plan for about 10 billion euros a year of tax relief stalled over how to pay for it.",
+     "src": [
+      "degov",
+      "dereform"
+     ],
+     "score": 48
+    },
+    "honesty": {
+     "a": 46,
+     "b": 36,
+     "conf": "medium",
+     "note": "He promised not to touch the debt rule, then changed it. He gave the threat from Russia as the reason.",
+     "src": [
+      "wmerz"
+     ],
+     "score": 41
+    },
+    "freedom": {
+     "a": 74,
+     "b": 72,
+     "conf": "medium",
+     "note": "Germany scores 95 of 100 for freedom. He used the outgoing parliament to pass the debt change, which was legal but criticized.",
+     "src": [
+      "fh",
+      "rsf",
+      "wmerz"
+     ],
+     "score": 73
+    },
+    "education": {
+     "a": 56,
+     "b": 48,
+     "conf": "low",
+     "note": "His package includes a second chance program for young people without qualifications. I found no results yet.",
+     "src": [
+      "degov"
+     ],
+     "score": 52
+    },
+    "fairness": {
+     "a": 54,
+     "b": 46,
+     "conf": "medium",
+     "note": "The tax plan asks top earners to pay more so that average households pay less. It has not passed.",
+     "src": [
+      "degov",
+      "dereform"
+     ],
+     "score": 50
+    }
+   },
+   "money_facts": [
+    "He was a corporate lawyer and sat on many company boards, including BlackRock Germany.",
+    "He is widely described as a multimillionaire and owns two airplanes."
+   ],
+   "money_view": "The wealth has a visible source and came before office. Germans would be better served by a full public list. The sources I read do not show wrongdoing.",
+   "policies": [
+    {
+     "title": "Tax relief for average earners",
+     "what": "Raises tax-free allowances and child benefit, with more tax at the top. It was promised for January 2027.",
+     "cost": "About 10 billion euros a year.",
+     "payer": "Top earners in part. The rest is unresolved, which is why it stalled.",
+     "why": "It would help average households by up to 600 euros a year if it passes.",
+     "preds": [],
+     "src": [
+      "degov",
+      "dereform"
+     ]
+    },
+    {
+     "title": "Pension reform",
+     "what": "Changes meant to slow the growing cost of an aging population.",
+     "cost": "Subsidies already cost 127 billion euros a year. I don't know the savings.",
+     "payer": "Future retirees or taxpayers, depending on the final plan.",
+     "why": "The need is real. A narrow coalition and a rising far right make it hard to pass.",
+     "preds": [
+      "de27"
+     ],
+     "src": [
+      "dereform"
+     ]
+    }
+   ],
+   "overall": 53
+  },
+  {
+   "id": "takaichi",
+   "name": "Sanae Takaichi",
+   "party": "W",
+   "country": "Japan",
+   "office": "Prime Minister of Japan",
+   "group": "world",
+   "term": "Since October 21, 2025",
+   "line": "Popular and quick to act for households. She has not explained how her biggest tax cut will be paid for.",
+   "best": "Japan is among the safest and freest countries here, and she is cutting the tax on food from 8% to 1%.",
+   "worst": "The food tax cut costs about 4 trillion yen a year with no clear funding.",
+   "scores": {
+    "money": {
+     "a": 46,
+     "b": 42,
+     "conf": "medium",
+     "note": "Prices rose 2.5%. She pledged to issue no deficit bonds for the food tax cut, but the funding is unclear.",
+     "src": [
+      "infl",
+      "jptax"
+     ],
+     "score": 44
+    },
+    "safety": {
+     "a": 74,
+     "b": 74,
+     "conf": "low",
+     "note": "The murder rate is about 0.2 per 100,000, the lowest here. That was true long before she took office.",
+     "src": [
+      "hom"
+     ],
+     "score": 74
+    },
+    "finances": {
+     "a": 62,
+     "b": 52,
+     "conf": "medium",
+     "note": "She declared about 32 million yen in assets. Her party branch took a donation 2.5 million yen over the legal limit, then returned the excess and called it an administrative error.",
+     "src": [
+      "jpassets",
+      "jpdon"
+     ],
+     "score": 57
+    },
+    "environment": {
+     "a": 40,
+     "b": 40,
+     "conf": "low",
+     "note": "Japan ranks 57th on climate. I found no major new step from her.",
+     "src": [
+      "ccpi"
+     ],
+     "score": 40
+    },
+    "nextgen": {
+     "a": 44,
+     "b": 42,
+     "conf": "low",
+     "note": "The tax cut helps families now. If borrowing pays for it, the young inherit the bill.",
+     "src": [
+      "jptax"
+     ],
+     "score": 43
+    },
+    "middle": {
+     "a": 58,
+     "b": 58,
+     "conf": "medium",
+     "note": "Cheaper food and about 600 billion yen a year in cash support help ordinary budgets directly.",
+     "src": [
+      "jptax"
+     ],
+     "score": 58
+    },
+    "honesty": {
+     "a": 48,
+     "b": 44,
+     "conf": "low",
+     "note": "I found no systematic check of her claims. Promising a large tax cut without a funding plan is a gap.",
+     "src": [
+      "jptax"
+     ],
+     "score": 46
+    },
+    "freedom": {
+     "a": 60,
+     "b": 64,
+     "conf": "medium",
+     "note": "Japan scores 96 of 100 for freedom but ranks 62nd for the press. In 2016 she said the government could suspend broadcasters it judged biased.",
+     "src": [
+      "fh",
+      "rsf",
+      "wtak"
+     ],
+     "score": 62
+    },
+    "education": {
+     "a": 50,
+     "b": 50,
+     "conf": "low",
+     "note": "I don't know. I found no clear evidence either way, so this sits at the midpoint.",
+     "src": [
+      "wtak"
+     ],
+     "score": 50
+    },
+    "fairness": {
+     "a": 58,
+     "b": 54,
+     "conf": "medium",
+     "note": "Food takes a larger share of poor families' budgets, so this cut helps them most in proportion.",
+     "src": [
+      "jptax"
+     ],
+     "score": 56
+    }
+   },
+   "money_facts": [
+    "She declared about 32.06 million yen in assets when her cabinet formed, including real estate in Nara.",
+    "Her local party branch received 10 million yen from a company limited to 7.5 million a year. The excess was returned."
+   ],
+   "money_view": "Her declared wealth is ordinary. The donation looks like poor checking, and it was corrected. The sources I read do not show personal gain.",
+   "policies": [
+    {
+     "title": "A two-year cut in the food tax",
+     "what": "The sales tax on food drops from 8% to 1% for two years from April 2027.",
+     "cost": "About 4 trillion yen a year, plus about 600 billion a year in cash support.",
+     "payer": "I don't know. She has ruled out deficit bonds but has not named the money.",
+     "why": "Prices at the till should fall. Ending a popular tax cut after two years is the hard part.",
+     "preds": [
+      "jp27"
+     ],
+     "src": [
+      "jptax"
+     ]
+    }
+   ],
+   "overall": 53
+  },
+  {
+   "id": "carney",
+   "name": "Mark Carney",
+   "party": "W",
+   "country": "Canada",
+   "office": "Prime Minister of Canada",
+   "group": "world",
+   "term": "Since March 14, 2025",
+   "line": "Competent and open about missing the climate target, after removing several of the rules meant to reach it.",
+   "best": "Canada is among the freest and least corrupt countries here, with inflation at 2.4%.",
+   "worst": "A former UN climate envoy now leads a country ranked 61st on climate, with a pipeline on the way.",
+   "scores": {
+    "money": {
+     "a": 46,
+     "b": 42,
+     "conf": "medium",
+     "note": "Prices rose a mild 2.4%. The deficit doubled in the last budget year to about 72 billion dollars, by the budget watchdog's estimate.",
+     "src": [
+      "infl",
+      "cadef"
+     ],
+     "score": 44
+    },
+    "safety": {
+     "a": 64,
+     "b": 64,
+     "conf": "low",
+     "note": "The murder rate is about 2 per 100,000. I found little that ties it to him.",
+     "src": [
+      "hom"
+     ],
+     "score": 64
+    },
+    "finances": {
+     "a": 62,
+     "b": 54,
+     "conf": "medium",
+     "note": "He used a blind trust and a formal screen for companies he had ties to. He disclosed his holdings after becoming leader, without values, and critics called that too little.",
+     "src": [
+      "cascreen"
+     ],
+     "score": 58
+    },
+    "environment": {
+     "a": 36,
+     "b": 24,
+     "conf": "high",
+     "note": "He dropped a planned cap on oil and gas emissions, eased clean power rules and ended the electric vehicle mandate. Emissions are on course to fall 24% by 2030, against a target of at least 40%.",
+     "src": [
+      "caclim",
+      "caemit"
+     ],
+     "score": 30
+    },
+    "nextgen": {
+     "a": 56,
+     "b": 50,
+     "conf": "low",
+     "note": "He created a federal agency to build homes. I found no neutral count of what it has finished.",
+     "src": [
+      "wcarney"
+     ],
+     "score": 53
+    },
+    "middle": {
+     "a": 54,
+     "b": 52,
+     "conf": "medium",
+     "note": "Ending the consumer carbon tax lowered fuel bills, and it also ended the rebates that went with it.",
+     "src": [
+      "wcarney"
+     ],
+     "score": 53
+    },
+    "honesty": {
+     "a": 58,
+     "b": 44,
+     "conf": "medium",
+     "note": "He admitted plainly that Canada will miss its target. His climate record in office does not match what he argued for years.",
+     "src": [
+      "caclim",
+      "wcarney"
+     ],
+     "score": 51
+    },
+    "freedom": {
+     "a": 78,
+     "b": 74,
+     "conf": "medium",
+     "note": "Canada scores 97 of 100 for freedom, the highest here. Critics say fast approvals trample Indigenous rights.",
+     "src": [
+      "fh",
+      "rsf",
+      "caclim"
+     ],
+     "score": 76
+    },
+    "education": {
+     "a": 50,
+     "b": 50,
+     "conf": "low",
+     "note": "I don't know. I found no clear evidence either way, so this sits at the midpoint.",
+     "src": [
+      "wcarney"
+     ],
+     "score": 50
+    },
+    "fairness": {
+     "a": 54,
+     "b": 50,
+     "conf": "low",
+     "note": "The carbon rebate had returned money to households. I found no neutral study of who gained and lost when it ended.",
+     "src": [
+      "wcarney"
+     ],
+     "score": 52
+    }
+   },
+   "money_facts": [
+    "Before office he held options and deferred shares in Brookfield, where he was vice chair, and shares in Stripe.",
+    "All of it went into a blind trust days before he became prime minister. The filing gives no values."
+   ],
+   "money_view": "The safeguards are real and stronger than most in this group. A blind trust still cannot make him forget what went into it. The sources I read do not show wrongdoing.",
+   "policies": [
+    {
+     "title": "Climate plan led by investment",
+     "what": "Swaps several rules on emissions for spending on power lines, clean electricity and faster approvals.",
+     "cost": "I don't know. The reports I could read give no total.",
+     "payer": "Taxpayers and investors, and future Canadians if emissions stay high.",
+     "why": "More clean power helps. Dropping the rules makes the 2030 target out of reach by the government's own figures.",
+     "preds": [
+      "ca27"
+     ],
+     "src": [
+      "caclim",
+      "caemit"
+     ]
+    }
+   ],
+   "overall": 53
+  },
+  {
+   "id": "lula",
+   "name": "Luiz Inácio Lula da Silva",
+   "party": "W",
+   "country": "Brazil",
+   "office": "President of Brazil",
+   "group": "world",
+   "term": "Third term since January 1, 2023; reelected in October 2026",
+   "line": "Strong on forests, wages and fairness. Budget targets slipped, and murder is still common.",
+   "best": "Amazon clearing fell to its lowest level in over a decade, and unemployment hit record lows.",
+   "worst": "Brazil still has 18.7 murders per 100,000 people, and prices rose 4.8%.",
+   "scores": {
+    "money": {
+     "a": 44,
+     "b": 38,
+     "conf": "medium",
+     "note": "Prices rose 4.8%. He set a spending rule in 2023 and then said the 2024 budget target was unlikely to be met.",
+     "src": [
+      "infl",
+      "wlula2"
+     ],
+     "score": 41
+    },
+    "safety": {
+     "a": 48,
+     "b": 46,
+     "conf": "medium",
+     "note": "The murder rate was 18.7 per 100,000 in 2024. He has backed a new program against organized crime.",
+     "src": [
+      "hom",
+      "brpol"
+     ],
+     "score": 47
+    },
+    "finances": {
+     "a": 72,
+     "b": 50,
+     "conf": "medium",
+     "note": "He files his assets with the election court. His 2017 and later convictions were annulled in 2021, and the Supreme Court found the trial judge biased in one of them. His son now faces inquiries, with no charge.",
+     "src": [
+      "brwealth",
+      "wlula",
+      "brson"
+     ],
+     "score": 61
+    },
+    "environment": {
+     "a": 70,
+     "b": 60,
+     "conf": "high",
+     "note": "Amazon clearing fell to its lowest level in over a decade. He has not backed a phase-out of oil.",
+     "src": [
+      "wlula",
+      "ccpi"
+     ],
+     "score": 65
+    },
+    "nextgen": {
+     "a": 56,
+     "b": 54,
+     "conf": "medium",
+     "note": "Tax and forest policy both help the long run. The slipping budget targets do not.",
+     "src": [
+      "wlula2"
+     ],
+     "score": 55
+    },
+    "middle": {
+     "a": 66,
+     "b": 64,
+     "conf": "high",
+     "note": "Unemployment fell to 5.6% in 2025. He exempted incomes up to 5,000 reais a month from tax and won a shorter working week.",
+     "src": [
+      "wlula2",
+      "brtax",
+      "wlula"
+     ],
+     "score": 65
+    },
+    "honesty": {
+     "a": 48,
+     "b": 50,
+     "conf": "low",
+     "note": "I found no systematic check of his claims. He said his son should answer to the law like anyone else.",
+     "src": [
+      "brson"
+     ],
+     "score": 49
+    },
+    "freedom": {
+     "a": 66,
+     "b": 64,
+     "conf": "medium",
+     "note": "Brazil scores 72 of 100 for freedom and ranks 52nd for the press.",
+     "src": [
+      "fh",
+      "rsf"
+     ],
+     "score": 65
+    },
+    "education": {
+     "a": 62,
+     "b": 54,
+     "conf": "medium",
+     "note": "A program pays poorer students to finish high school. The federal audit court questioned how it was funded.",
+     "src": [
+      "wlula2"
+     ],
+     "score": 58
+    },
+    "fairness": {
+     "a": 72,
+     "b": 66,
+     "conf": "high",
+     "note": "The income tax change lifts the burden on lower earners and is paid for by a small group at the top.",
+     "src": [
+      "brtax",
+      "brpol"
+     ],
+     "score": 69
+    }
+   },
+   "money_facts": [
+    "He declared 4.77 million reais in assets in August 2026, down from 7.42 million in 2022.",
+    "His corruption convictions were annulled in 2021 because the court lacked authority, and the judge was found biased in one case. He has not been retried and found guilty since, as far as I found.",
+    "Three inquiries approved in 2026 concern his son. The reporting says Lula is not a target, and his son denies wrongdoing."
+   ],
+   "money_view": "An annulled conviction is not a conviction, so I do not count it as guilt. It was annulled on authority and bias, which is different from a finding that nothing happened. The inquiries into his son deserve watching.",
+   "policies": [
+    {
+     "title": "No income tax below 5,000 reais a month",
+     "what": "Frees lower earners from income tax and sets a minimum rate for the highest incomes.",
+     "cost": "About 31.2 billion reais in 2026.",
+     "payer": "A minimum tax on incomes above 600,000 reais a year, about 140,000 people.",
+     "why": "It is simple and already law. The risk is that high earners find ways around the minimum rate.",
+     "preds": [
+      "br27"
+     ],
+     "src": [
+      "brtax",
+      "brpol"
+     ]
+    }
+   ],
+   "overall": 58
+  },
+  {
+   "id": "sheinbaum",
+   "name": "Claudia Sheinbaum",
+   "party": "W",
+   "country": "Mexico",
+   "office": "President of Mexico",
+   "group": "world",
+   "term": "Since October 1, 2024",
+   "line": "Killings are down sharply and poorer families are gaining. Courts and other checks on her power are weaker.",
+   "best": "By the government's count, killings fell from 86.9 a day to 42.2 in about two years.",
+   "worst": "Missing-person reports are rising, and judges are now chosen in elections that critics say weaken the courts.",
+   "scores": {
+    "money": {
+     "a": 50,
+     "b": 48,
+     "conf": "medium",
+     "note": "Prices rose 3.9%. The IMF expected growth of only 1% in her first year.",
+     "src": [
+      "infl",
+      "mxatl"
+     ],
+     "score": 49
+    },
+    "safety": {
+     "a": 60,
+     "b": 64,
+     "conf": "medium",
+     "note": "The government reports killings down by half since she took office. Missing-person reports are up 31% since 2022, which may hide some of them, and the level is still very high.",
+     "src": [
+      "mxhom",
+      "mxatl",
+      "hom"
+     ],
+     "score": 62
+    },
+    "finances": {
+     "a": 80,
+     "b": 76,
+     "conf": "medium",
+     "note": "She files each year and lists one apartment, a 2013 car and her salary. Two 8% company stakes in her 2024 filing are missing from the later public versions.",
+     "src": [
+      "mxwealth"
+     ],
+     "score": 78
+    },
+    "environment": {
+     "a": 46,
+     "b": 36,
+     "conf": "medium",
+     "note": "She is a climate scientist, yet her energy reform protects the state oil and power companies. Mexico ranks 31st on climate.",
+     "src": [
+      "wshein",
+      "ccpi"
+     ],
+     "score": 41
+    },
+    "nextgen": {
+     "a": 62,
+     "b": 56,
+     "conf": "medium",
+     "note": "Her target is 1.8 million homes. The government lists 274,000 under construction and 24,500 delivered.",
+     "src": [
+      "mxhouse"
+     ],
+     "score": 59
+    },
+    "middle": {
+     "a": 66,
+     "b": 62,
+     "conf": "medium",
+     "note": "The minimum wage rose 12%, and a rule now keeps it rising faster than prices.",
+     "src": [
+      "mxatl",
+      "wshein"
+     ],
+     "score": 64
+    },
+    "honesty": {
+     "a": 50,
+     "b": 50,
+     "conf": "low",
+     "note": "I found no systematic check of her claims. Many of her best results rest on the government's own count.",
+     "src": [
+      "mxatl"
+     ],
+     "score": 50
+    },
+    "freedom": {
+     "a": 36,
+     "b": 34,
+     "conf": "medium",
+     "note": "Mexico scores 59 of 100 for freedom and ranks 122nd for the press. Electing judges by popular vote gives her party more reach over the courts.",
+     "src": [
+      "fh",
+      "rsf",
+      "wshein"
+     ],
+     "score": 35
+    },
+    "education": {
+     "a": 60,
+     "b": 52,
+     "conf": "low",
+     "note": "She expanded support for primary school students. I found no results yet.",
+     "src": [
+      "wshein"
+     ],
+     "score": 56
+    },
+    "fairness": {
+     "a": 68,
+     "b": 64,
+     "conf": "medium",
+     "note": "Cash programs reach poor families directly. The government counts 13.4 million people out of poverty since 2018, most of it before her term.",
+     "src": [
+      "mxatl"
+     ],
+     "score": 66
+    }
+   },
+   "money_facts": [
+    "Her 2026 filing lists net income of about 1.79 million pesos, an apartment bought in 1999 and a 2013 car.",
+    "Her 2024 filing also listed 8% stakes in two companies. They do not appear in the 2025 or 2026 public versions, and I don't know why."
+   ],
+   "money_view": "Her finances look modest and open. The missing company stakes deserve a plain explanation. The sources I read do not show wrongdoing.",
+   "policies": [
+    {
+     "title": "Build 1.8 million homes",
+     "what": "A federal program to build affordable homes during her term.",
+     "cost": "I don't know. The release I read gives no total.",
+     "payer": "Taxpayers and public housing funds.",
+     "why": "Demand is real and building has started. Delivering 24,500 of 1.8 million shows how far there is to go.",
+     "preds": [],
+     "src": [
+      "mxhouse"
+     ]
+    },
+    {
+     "title": "Security strategy",
+     "what": "More intelligence work and federal forces aimed at the areas with the most killings.",
+     "cost": "I don't know. I found no neutral figure.",
+     "payer": "Mexican taxpayers.",
+     "why": "The fall is large, even by a government count. Missing people and fear of crime show it is not solved.",
+     "preds": [
+      "mx27"
+     ],
+     "src": [
+      "mxhom",
+      "mxatl"
+     ]
+    }
+   ],
+   "overall": 56
+  },
+  {
+   "id": "zelenskyy",
+   "name": "Volodymyr Zelenskyy",
+   "party": "W",
+   "country": "Ukraine",
+   "office": "President of Ukraine",
+   "group": "world",
+   "term": "Since May 20, 2019",
+   "line": "Has kept his country alive under invasion. Corruption cases now reach people close to him.",
+   "best": "He stayed and led the defense, and he reversed a bad law on corruption agencies within days of protests.",
+   "worst": "A former chief of staff and a former business partner face corruption cases.",
+   "scores": {
+    "money": {
+     "a": 44,
+     "b": 40,
+     "conf": "medium",
+     "note": "Prices rose 12.0%, mostly the effect of war. The country depends on foreign aid, including 90 billion euros from the EU for 2026 and 2027.",
+     "src": [
+      "infl",
+      "uanv"
+     ],
+     "score": 42
+    },
+    "safety": {
+     "a": 64,
+     "b": 50,
+     "conf": "medium",
+     "note": "He leads the defense against an invasion he did not start. Russian attacks still make daily life dangerous.",
+     "src": [
+      "wzel"
+     ],
+     "score": 57
+    },
+    "finances": {
+     "a": 46,
+     "b": 40,
+     "conf": "medium",
+     "note": "Leaked papers showed that he held a share in an offshore company, left it out of his declarations and passed it to an associate before the 2019 election.",
+     "src": [
+      "uapan"
+     ],
+     "score": 43
+    },
+    "environment": {
+     "a": 48,
+     "b": 48,
+     "conf": "low",
+     "note": "I don't know. War dominates, and the latest climate ranking I read has no current score for Ukraine.",
+     "src": [
+      "ccpi"
+     ],
+     "score": 48
+    },
+    "nextgen": {
+     "a": 44,
+     "b": 40,
+     "conf": "low",
+     "note": "Joining the EU could change the country's future. For now most money goes to survival.",
+     "src": [
+      "uanv",
+      "wzel"
+     ],
+     "score": 42
+    },
+    "middle": {
+     "a": 42,
+     "b": 38,
+     "conf": "low",
+     "note": "War and high prices leave little room for a normal life. I give him limited blame for that.",
+     "src": [
+      "infl",
+      "wzel"
+     ],
+     "score": 40
+    },
+    "honesty": {
+     "a": 50,
+     "b": 46,
+     "conf": "medium",
+     "note": "He signed a law that stripped two anti-corruption agencies of independence in July 2025, then restored it nine days later after protests. Reversing was right.",
+     "src": [
+      "wzel"
+     ],
+     "score": 48
+    },
+    "freedom": {
+     "a": 48,
+     "b": 44,
+     "conf": "medium",
+     "note": "Elections are on hold under martial law, and 11 parties with ties to Russia were suspended in 2022. The press still reports on cases near the president, and Ukraine ranks 55th.",
+     "src": [
+      "wzel",
+      "rsf",
+      "fh"
+     ],
+     "score": 46
+    },
+    "education": {
+     "a": 50,
+     "b": 50,
+     "conf": "low",
+     "note": "I don't know. I found no clear evidence either way, so this sits at the midpoint.",
+     "src": [
+      "wzel"
+     ],
+     "score": 50
+    },
+    "fairness": {
+     "a": 48,
+     "b": 48,
+     "conf": "low",
+     "note": "Everyone carries the war, though not equally. Cases about insiders profiting during wartime are a serious stain.",
+     "src": [
+      "uanv"
+     ],
+     "score": 48
+    }
+   },
+   "money_facts": [
+    "Leaked documents showed he owned a quarter of an offshore company and did not declare it in 2018. He passed the stake to an associate in 2019.",
+    "The company later agreed to keep paying dividends to a firm owned by his wife.",
+    "The reporters found no sign that he took part in the London property deals. Cases in 2026 name associates. I found no report that he is a suspect."
+   ],
+   "money_view": "The undeclared company is a real failure of openness. The 2026 cases are about people around him, and I do not count them as his guilt, though he chose those people.",
+   "policies": [
+    {
+     "title": "Ending the war with security guarantees",
+     "what": "He seeks a peace that keeps Ukraine independent and protected from another attack.",
+     "cost": "The EU approved 90 billion euros for 2026 and 2027. I don't know the full cost.",
+     "payer": "European taxpayers and Ukrainians.",
+     "why": "It depends mostly on Moscow. An analyst quoted in December called the talks an impasse, though prisoners were exchanged.",
+     "preds": [
+      "ua27"
+     ],
+     "src": [
+      "uanv"
+     ]
+    }
+   ],
+   "overall": 46
+  }
+ ],
+ "world": {
+  "ind": {
+   "xi": {
+    "infl": 0.6,
+    "cpi": 43,
+    "cpirank": 76,
+    "press": 13.85,
+    "pressrank": 178,
+    "free": 9,
+    "clim": 44.45,
+    "climrank": 54,
+    "hom": 0.5,
+    "homyear": 2020
+   },
+   "modi": {
+    "infl": 6.2,
+    "cpi": 39,
+    "cpirank": 91,
+    "press": 31.96,
+    "pressrank": 157,
+    "free": 63,
+    "clim": 61.31,
+    "climrank": 23,
+    "hom": 2.7,
+    "homyear": 2023
+   },
+   "putin": {
+    "infl": 7.3,
+    "cpi": 22,
+    "cpirank": 157,
+    "press": 23.15,
+    "pressrank": 172,
+    "free": 12,
+    "clim": 23.09,
+    "climrank": 64,
+    "hom": 7.8,
+    "homyear": 2024
+   },
+   "macron": {
+    "infl": 3.1,
+    "cpi": 66,
+    "cpirank": 27,
+    "press": 76.68,
+    "pressrank": 25,
+    "free": 89,
+    "clim": 62.42,
+    "climrank": 21,
+    "hom": 1.3,
+    "homyear": 2024
+   },
+   "merz": {
+    "infl": 2.7,
+    "cpi": 77,
+    "cpirank": 10,
+    "press": 82.17,
+    "pressrank": 14,
+    "free": 95,
+    "clim": 61.51,
+    "climrank": 22,
+    "hom": 0.9,
+    "homyear": 2024
+   },
+   "takaichi": {
+    "infl": 2.5,
+    "cpi": 71,
+    "cpirank": 18,
+    "press": 62.9,
+    "pressrank": 62,
+    "free": 96,
+    "clim": 40.95,
+    "climrank": 57,
+    "hom": 0.2,
+    "homyear": 2024
+   },
+   "carney": {
+    "infl": 2.4,
+    "cpi": 75,
+    "cpirank": 16,
+    "press": 78.76,
+    "pressrank": 20,
+    "free": 97,
+    "clim": 28.3,
+    "climrank": 61,
+    "hom": 2.0,
+    "homyear": 2024
+   },
+   "lula": {
+    "infl": 4.8,
+    "cpi": 35,
+    "cpirank": 107,
+    "press": 66.37,
+    "pressrank": 52,
+    "free": 72,
+    "clim": 58.16,
+    "climrank": 27,
+    "hom": 18.7,
+    "homyear": 2024
+   },
+   "sheinbaum": {
+    "infl": 3.9,
+    "cpi": 27,
+    "cpirank": 141,
+    "press": 45.23,
+    "pressrank": 122,
+    "free": 59,
+    "clim": 57.24,
+    "climrank": 31,
+    "hom": 25.6,
+    "homyear": 2024
+   },
+   "zelenskyy": {
+    "infl": 12.0,
+    "cpi": 36,
+    "cpirank": 104,
+    "press": 66.1,
+    "pressrank": 55,
+    "free": 51,
+    "clim": null,
+    "climrank": null,
+    "hom": 3.8,
+    "homyear": 2021
+   },
+   "trump": {
+    "infl": 3.7,
+    "cpi": 64,
+    "cpirank": 29,
+    "press": 62.61,
+    "pressrank": 64,
+    "free": 84,
+    "clim": 21.84,
+    "climrank": 65,
+    "hom": 5.8,
+    "homyear": 2023
+   }
+  },
+  "new": [
+   {
+    "name": "Andy Burnham",
+    "office": "Prime Minister of the United Kingdom",
+    "since": "July 2026"
+   },
+   {
+    "name": "Gadi Eisenkot",
+    "office": "Prime Minister of Israel",
+    "since": "December 10, 2026"
+   }
+  ]
+ },
+ "predictions": [
+  {
+   "id": "speaker",
+   "who": "jeffries",
+   "text": "Hakeem Jeffries is elected Speaker by January 7, 2027.",
+   "p": 96,
+   "due": "2027-01-07",
+   "settle": "House roll call",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "sita",
+   "who": "johnson",
+   "text": "The Stop Insider Trading Act becomes law before this Congress ends.",
+   "p": 4,
+   "due": "2027-01-03",
+   "settle": "Congress.gov",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "t301",
+   "who": "trump",
+   "text": "The new Section 301 rates are in force on at least five of the 14 economies.",
+   "p": 75,
+   "due": "2027-06-30",
+   "settle": "U.S. Trade Representative notices",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "t301w",
+   "who": "trump",
+   "text": "The U.S. goods trade deficit for 2027 is at least 5% smaller than for 2026.",
+   "p": 30,
+   "due": "2028-02-28",
+   "settle": "Census Bureau annual trade figures",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "rate",
+   "who": "trump",
+   "text": "The Fed's rate is at least one full point lower than it was on December 24, 2026.",
+   "p": 8,
+   "due": "2027-12-31",
+   "settle": "Federal Reserve",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "fraud",
+   "who": "vance",
+   "text": "The government's improper payment total for fiscal 2026 is below the $186 billion of fiscal 2025.",
+   "p": 40,
+   "due": "2027-06-30",
+   "settle": "Government Accountability Office",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "fraudv",
+   "who": "vance",
+   "text": "A federal watchdog or CBO confirms at least $50 billion of savings from the task force.",
+   "p": 5,
+   "due": "2027-12-31",
+   "settle": "GAO, inspector general or CBO report",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "def27",
+   "who": "johnson",
+   "text": "The federal deficit for fiscal 2027 is smaller than for fiscal 2026.",
+   "p": 35,
+   "due": "2027-10-31",
+   "settle": "Congressional Budget Office",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "medenr",
+   "who": "johnson",
+   "text": "Medicaid enrollment in December 2027 is at least one million below December 2026.",
+   "p": 75,
+   "due": "2028-04-30",
+   "settle": "Federal Medicaid enrollment data",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "medwork",
+   "who": "johnson",
+   "text": "A CBO, GAO or peer-reviewed study finds the work rules raised employment.",
+   "p": 12,
+   "due": "2028-12-31",
+   "settle": "The published study",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "elec",
+   "who": "thune",
+   "text": "Home electricity prices rise more slowly than overall inflation from December 2026 to December 2028.",
+   "p": 35,
+   "due": "2029-01-31",
+   "settle": "Bureau of Labor Statistics",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "starts",
+   "who": "thune",
+   "text": "More homes are started in 2027 than in 2026.",
+   "p": 45,
+   "due": "2028-01-31",
+   "settle": "Census Bureau housing starts",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "aca",
+   "who": "schumer",
+   "text": "Larger health insurance credits become law.",
+   "p": 20,
+   "due": "2027-12-31",
+   "settle": "Congress.gov",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "acaw",
+   "who": "schumer",
+   "text": "If the credits become law, marketplace enrollment rises at the next sign-up period.",
+   "p": 88,
+   "due": "2028-03-31",
+   "settle": "Federal enrollment report",
+   "kind": "if",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "tarrep",
+   "who": "schumer",
+   "text": "A law repealing most of the tariffs added since 2025 takes effect.",
+   "p": 4,
+   "due": "2027-12-31",
+   "settle": "Congress.gov",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "stockban",
+   "who": "schumer",
+   "text": "A law limiting stock trading by members of Congress takes effect or is signed.",
+   "p": 35,
+   "due": "2027-12-31",
+   "settle": "Congress.gov",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "wage",
+   "who": "jeffries",
+   "text": "A higher federal minimum wage is signed into law.",
+   "p": 8,
+   "due": "2027-12-31",
+   "settle": "Congress.gov",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "undo",
+   "who": "jeffries",
+   "text": "A full reversal of the 2025 Medicaid cuts becomes law.",
+   "p": 2,
+   "due": "2027-12-31",
+   "settle": "Congress.gov",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "insulin",
+   "who": "jeffries",
+   "text": "A $35 insulin cap for people with private insurance becomes law.",
+   "p": 20,
+   "due": "2027-12-31",
+   "settle": "Congress.gov",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "balance",
+   "who": "jordan",
+   "text": "The federal budget is balanced in any year through fiscal 2030.",
+   "p": 1,
+   "due": "2030-10-31",
+   "settle": "Congressional Budget Office",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "veto",
+   "who": "jordan",
+   "text": "Congress does not override any presidential veto during 2027.",
+   "p": 80,
+   "due": "2027-12-31",
+   "settle": "Senate veto records",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "cpi",
+   "who": null,
+   "text": "Consumer prices rise less than 3.0% in the year to December 2027.",
+   "p": 45,
+   "due": "2028-01-31",
+   "settle": "Bureau of Labor Statistics",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "jobs",
+   "who": null,
+   "text": "Unemployment is above 4.5% in December 2027.",
+   "p": 40,
+   "due": "2028-01-31",
+   "settle": "Bureau of Labor Statistics",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "murder",
+   "who": null,
+   "text": "The FBI reports fewer murders for 2026 than for 2025.",
+   "p": 95,
+   "due": "2027-10-31",
+   "settle": "FBI annual crime report",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "shut",
+   "who": null,
+   "text": "Federal funding lapses after the March 19, 2027 deadline, by April 1.",
+   "p": 25,
+   "due": "2027-04-01",
+   "settle": "Office of Management and Budget",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "cn27",
+   "who": "xi",
+   "text": "Consumer prices in China rise less than 2.0% in the year to December 2027.",
+   "p": 85,
+   "due": "2028-01-31",
+   "settle": "China's National Bureau of Statistics",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "in27",
+   "who": "modi",
+   "text": "Consumer prices in India rise less than 5.0% in the year to December 2027.",
+   "p": 55,
+   "due": "2028-01-31",
+   "settle": "India's statistics ministry",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "ru27",
+   "who": "putin",
+   "text": "Russia's 2027 budget deficit ends up larger, as a share of the economy, than the budget planned.",
+   "p": 75,
+   "due": "2028-02-28",
+   "settle": "Russian finance ministry",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "fr27",
+   "who": "macron",
+   "text": "France's 2027 deficit is 5.0% of output or less.",
+   "p": 40,
+   "due": "2028-04-30",
+   "settle": "INSEE, France's statistics office",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "de27",
+   "who": "merz",
+   "text": "The German parliament passes a pension reform by the end of 2027.",
+   "p": 60,
+   "due": "2027-12-31",
+   "settle": "Bundestag records",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "jp27",
+   "who": "takaichi",
+   "text": "Japan's 1% tax on food is in force on April 30, 2027.",
+   "p": 92,
+   "due": "2027-04-30",
+   "settle": "Japan's Ministry of Finance",
+   "kind": "happens",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "ca27",
+   "who": "carney",
+   "text": "Canada's next federal emissions projection still shows the 2030 target being missed.",
+   "p": 95,
+   "due": "2027-12-31",
+   "settle": "Environment and Climate Change Canada",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "br27",
+   "who": "lula",
+   "text": "Average unemployment in Brazil in 2027 is lower than in 2026.",
+   "p": 45,
+   "due": "2028-02-28",
+   "settle": "IBGE, Brazil's statistics office",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "mx27",
+   "who": "sheinbaum",
+   "text": "Mexico reports fewer than 42.2 homicides a day for November 2027.",
+   "p": 62,
+   "due": "2027-12-31",
+   "settle": "Mexico's public security secretariat",
+   "kind": "works",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  },
+  {
+   "id": "ua27",
+   "who": "zelenskyy",
+   "text": "A ceasefire covering the whole front between Russia and Ukraine is in effect on December 31, 2027.",
+   "p": 35,
+   "due": "2027-12-31",
+   "settle": "Reports from at least two major news agencies",
+   "kind": "country",
+   "opened": "2026-12-24",
+   "status": "open",
+   "result": null
+  }
+ ],
+ "sources": {
+  "bls": {
+   "name": "Bureau of Labor Statistics, November CPI",
+   "url": "https://www.bls.gov/news.release/cpi.htm",
+   "trust": 5,
+   "lean": "Government data",
+   "view": "The standard measure of inflation. Career statisticians, published methods, and revisions are open."
+  },
+  "cbo": {
+   "name": "Congressional Budget Office, fiscal 2026 review",
+   "url": "https://www.cbo.gov/publication/61986",
+   "trust": 5,
+   "lean": "Nonpartisan",
+   "view": "The best single referee on what federal policy costs. Its forecasts still miss, but it misses in both directions."
+  },
+  "cbowage": {
+   "name": "Congressional Budget Office, Raise the Wage Act",
+   "url": "https://www.cbo.gov/system/files/2023-12/The_Budgetary_and_Economic_Effects_of_S.%202488_the_Raise_the_Wage_Act_of_2023_1.pdf",
+   "trust": 5,
+   "lean": "Nonpartisan",
+   "view": "Reliable, but this estimate is for a 2023 bill, so its dates are out of step with any 2027 version."
+  },
+  "gaofraud": {
+   "name": "The Cross Check, on the $230 billion fraud figure",
+   "url": "https://thecrosscheck.org/factcheck/2026-08-02-vance-fraud-task-force-230-billion-factcheck/",
+   "trust": 3,
+   "lean": "Fact checker, small outlet",
+   "view": "Small and little known. I used it because it cites the Government Accountability Office baseline it compares against."
+  },
+  "rci": {
+   "name": "RealClearInvestigations, on the fraud task force",
+   "url": "https://www.fairfieldsuntimes.com/news/investigative_reports/department-of-government-inefficiency-can-vance-reset-anti-fraud-push/article_707ec982-f50f-56d8-abb4-b4a456615710.html",
+   "trust": 3,
+   "lean": "Leans right",
+   "view": "A right-leaning outlet that is critical here of its own side's figures, which makes it more persuasive on this subject."
+  },
+  "tf": {
+   "name": "Tax Foundation, tariff tracker",
+   "url": "https://taxfoundation.org/research/federal-tax/trump-tariffs-trade-war/",
+   "trust": 4,
+   "lean": "Pro-market, leans right on tax",
+   "view": "Careful modelling. It generally favors lower taxes and freer trade, so expect it to dislike tariffs."
+  },
+  "tf301": {
+   "name": "Tax Foundation, proposed Section 301 tariffs",
+   "url": "https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/",
+   "trust": 4,
+   "lean": "Pro-market, leans right on tax",
+   "view": "Same strengths and same slant as its tariff tracker."
+  },
+  "crfb": {
+   "name": "Committee for a Responsible Federal Budget, 100 days agenda",
+   "url": "https://www.crfb.org/blogs/first-100-days-agenda-could-cost-more-4-trillion",
+   "trust": 4,
+   "lean": "Centrist deficit hawk",
+   "view": "Solid arithmetic built on CBO numbers. It cares about debt above other goals, whichever party is spending."
+  },
+  "crfbaca": {
+   "name": "Committee for a Responsible Federal Budget, health subsidies",
+   "url": "https://www.crfb.org/blogs/offsetting-aca-enhanced-subsidy-extensions",
+   "trust": 4,
+   "lean": "Centrist deficit hawk",
+   "view": "Solid arithmetic, with a consistent tilt toward lower borrowing."
+  },
+  "becker": {
+   "name": "Becker's, on the CBO subsidy estimate",
+   "url": "https://www.beckerspayer.com/policy-updates/subsidy-extension-would-increase-coverage-but-costs-350b-cbo/",
+   "trust": 4,
+   "lean": "Trade press",
+   "view": "Health industry news. Accurate on numbers it passes along from CBO."
+  },
+  "dist": {
+   "name": "ThinkAdvisor, on CBO's income analysis",
+   "url": "https://www.thinkadvisor.com/amp/2025/08/11/trump-tax-law-boosts-income-for-wealthy-squeezes-poor-cbo/",
+   "trust": 4,
+   "lean": "Trade press",
+   "view": "Financial-adviser news that repeats the CBO table by income group."
+  },
+  "house25": {
+   "name": "Yahoo News, House passes the 2025 tax and spending law",
+   "url": "https://www.yahoo.com/news/house-passes-sprawling-domestic-policy-183238798.html",
+   "trust": 4,
+   "lean": "Mainstream news",
+   "view": "Used for the vote count and CBO's cost at passage."
+  },
+  "sen25": {
+   "name": "WHYY, Senate passes the 2025 tax and spending law",
+   "url": "https://whyy.org/articles/trump-senate-republicans-big-funding-bill-passes/",
+   "trust": 4,
+   "lean": "Public media, slight left lean",
+   "view": "Straight vote reporting. Public media audiences and staff lean left, so I use it for facts, not framing."
+  },
+  "medicaid": {
+   "name": "Rolling Out, Medicaid work rules by state",
+   "url": "https://rollingout.com/2026/12/13/medicaid-work-2027-31-states-hit-pause/",
+   "trust": 3,
+   "lean": "Lifestyle and news site",
+   "view": "Not a health policy specialist. I would like to replace this with a federal source."
+  },
+  "rand": {
+   "name": "Managed Healthcare Executive, on a RAND study",
+   "url": "https://www.managedhealthcareexecutive.com/view/one-big-beautiful-bill-act-projected-to-reduce-state-medicaid-funding-by-664-billion",
+   "trust": 4,
+   "lean": "Trade press",
+   "view": "RAND is a respected nonpartisan research group. This is a summary, not the study."
+  },
+  "cbs": {
+   "name": "CBS News, on the president's financial disclosure",
+   "url": "https://www.cbsnews.com/news/trump-over-1-billion-on-crypto-ventures-financial-disclosures/",
+   "trust": 4,
+   "lean": "Mainstream, slight left lean",
+   "view": "Reports figures from a filing the president signed. Note that CBS paid a legal settlement listed in the same filing."
+  },
+  "cbsstock": {
+   "name": "CBS News, on the Senate stock trading vote",
+   "url": "https://www.cbsnews.com/news/senate-stock-trading-voter-id-bill-democrats-block/",
+   "trust": 4,
+   "lean": "Mainstream, slight left lean",
+   "view": "Quotes leaders of both parties on the same vote."
+  },
+  "factcheck": {
+   "name": "FactCheck.org, on interest rate claims",
+   "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
+   "trust": 4,
+   "lean": "Nonpartisan fact checker",
+   "view": "Shows its work. Conservatives often argue that fact checkers choose more Republican claims to check, which is a fair caution."
+  },
+  "fx": {
+   "name": "FXStreet, on inflation and the rate demand",
+   "url": "https://fxstreet.com/analysis/trump-wants-a-giant-rate-cut-even-as-core-inflation-hits-its-highest-since-2023-202612231640",
+   "trust": 3,
+   "lean": "Market commentary",
+   "view": "Good on rates. Written as opinion for traders."
+  },
+  "cfr": {
+   "name": "Council on Foreign Relations, on tariffs",
+   "url": "https://www.cfr.org/articles/what-the-next-congress-can-do-about-trumps-tariffs",
+   "trust": 4,
+   "lean": "Centrist, pro-trade",
+   "view": "Expert and well sourced. It has favored open trade for decades."
+  },
+  "ap": {
+   "name": "Arnold & Porter, December Capitol snapshot",
+   "url": "https://www.arnoldporter.com/-/media/files/perspectives/publications/2026/12/december-2026-capital-snapshot.pdf",
+   "trust": 4,
+   "lean": "Law firm, lobbying clients",
+   "view": "A dense, accurate summary. The firm lobbies, so I use it for votes and dates only."
+  },
+  "pbsj": {
+   "name": "PBS News, Jeffries' 100 hours agenda",
+   "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
+   "trust": 4,
+   "lean": "Public media, slight left lean",
+   "view": "A clear list of the agenda. It gives no prices and little opposition comment."
+  },
+  "pbss": {
+   "name": "PBS News, Schumer's agenda",
+   "url": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs",
+   "trust": 4,
+   "lean": "Public media, slight left lean",
+   "view": "Straight reporting. It says plainly that the funding is not explained."
+  },
+  "pbsmj": {
+   "name": "PBS News, interview with Mike Johnson",
+   "url": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses",
+   "trust": 4,
+   "lean": "Public media, slight left lean",
+   "view": "A full interview, so you can judge his answers for yourself."
+  },
+  "pbsjj": {
+   "name": "PBS News, Jordan elected minority leader",
+   "url": "https://www.pbs.org/newshour/politics/house-republicans-pick-ohio-rep-jim-jordan-to-lead-them-in-the-minority",
+   "trust": 4,
+   "lean": "Public media, slight left lean",
+   "view": "An Associated Press report."
+  },
+  "azf": {
+   "name": "AZFamily, Johnson's time as Speaker",
+   "url": "https://www.azfamily.com/2026/12/23/look-back-mike-johnsons-time-house-speaker/",
+   "trust": 4,
+   "lean": "Local TV news",
+   "view": "Balanced look back that includes his own case."
+  },
+  "breit": {
+   "name": "Breitbart, Jordan interview",
+   "url": "https://www.breitbart.com/clips/2026/12/13/jim-jordan-democrats-trying-to-undo-the-constitutional-structure-of-our-government/",
+   "trust": 2,
+   "lean": "Strongly right",
+   "view": "A partisan outlet. I used it only for Jordan's own words about his priorities."
+  },
+  "epoch": {
+   "name": "The Epoch Times, profile of Jordan",
+   "url": "https://www.theepochtimes.com/us/what-to-know-about-jim-jordan-the-next-house-gop-leader-6123287",
+   "trust": 2,
+   "lean": "Strongly right",
+   "view": "A partisan outlet with a history of misleading stories. I used it for his voting history, and it includes facts that cut against him."
+  },
+  "rollcall": {
+   "name": "Roll Call, Thune reelected leader",
+   "url": "https://rollcall.com/2026/11/10/thune-will-lead-republicans-through-the-minority/",
+   "trust": 5,
+   "lean": "Nonpartisan Congress news",
+   "view": "Specialist reporters who cover Congress all day."
+  },
+  "time": {
+   "name": "Time, Thune and the filibuster",
+   "url": "https://time.com/article/2026/07/29/trump-thune-senate-republicans-save-america-act/",
+   "trust": 4,
+   "lean": "Mainstream, slight left lean",
+   "view": "Direct quotes from Thune on the record."
+  },
+  "thunep": {
+   "name": "Senate Republican leader's office, permitting remarks",
+   "url": "https://www.republicanleader.senate.gov/newsroom/remarks/thune-permitting-reform-will-help-lower-costs-get-america-building-again/",
+   "trust": 2,
+   "lean": "Republican party source",
+   "view": "A politician describing his own bill. Good for what he says, not for whether it is true."
+  },
+  "thuneb": {
+   "name": "Senate Republican leader's office, bipartisanship remarks",
+   "url": "https://www.republicanleader.senate.gov/newsroom/remarks/thune-will-democrats-embrace-bipartisanship-in-the-next-congress/",
+   "trust": 2,
+   "lean": "Republican party source",
+   "view": "A politician describing his own record."
+  },
+  "newsmax": {
+   "name": "Newsmax, Thune on Canada tariffs",
+   "url": "https://www.newsmax.com/politics/john-thune-donald-trump-tariffs/2025/04/01/id/1205281/",
+   "trust": 2,
+   "lean": "Strongly right",
+   "view": "A partisan outlet. I used it for one quote from the Senate floor."
+  },
+  "bpc": {
+   "name": "Bipartisan Policy Center, the permitting law",
+   "url": "https://bipartisanpolicy.org/explainer/explaining-the-senate-permitting-bill-the-bipartisan-american-affordability-and-jobs-act/",
+   "trust": 4,
+   "lean": "Bipartisan, favors compromise",
+   "view": "Detailed and fair. It likes bipartisan deals as a matter of principle."
+  },
+  "hpac": {
+   "name": "HPAC, White House release on the permitting law",
+   "url": "https://www.hpac.com/government/press-release/55423627/president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law",
+   "trust": 2,
+   "lean": "White House press release",
+   "view": "Reprints the administration's own savings claims. I treat those as claims."
+  },
+  "hw": {
+   "name": "HousingWire, investor limits",
+   "url": "https://www.housingwire.com/articles/single-family-investor-home-cap/",
+   "trust": 4,
+   "lean": "Trade press",
+   "view": "Housing industry news. Clear on what the law does and does not do."
+  },
+  "asher": {
+   "name": "Jeff Asher, murder in the first half of 2026",
+   "url": "https://jasher.substack.com/p/murder-in-the-us-fell-dramatically",
+   "trust": 4,
+   "lean": "Independent analyst",
+   "view": "A respected crime data analyst who states his uncertainty openly."
+  },
+  "vfin": {
+   "name": "GovGreed, Vance's disclosure",
+   "url": "https://www.govgreed.com/vance-net-worth",
+   "trust": 3,
+   "lean": "Watchdog site",
+   "view": "Adds up ranges from the official form. The name shows its attitude, but the numbers trace to the filing."
+  },
+  "jfin": {
+   "name": "GovGreed, Jordan's disclosure",
+   "url": "https://www.govgreed.com/jim-jordan-net-worth",
+   "trust": 3,
+   "lean": "Watchdog site",
+   "view": "Adds up ranges from the official form."
+  },
+  "forbes": {
+   "name": "Forbes, finances of congressional leaders",
+   "url": "https://www.forbes.com/sites/kylemullins/2025/10/10/as-the-government-shutdown-drags-on-here-are-the-finances-of-congress-leaders/",
+   "trust": 4,
+   "lean": "Business press",
+   "view": "Estimates, not audited totals. The same method was applied to leaders of both parties."
+  },
+  "stock": {
+   "name": "Granite State Report, House stock trading votes",
+   "url": "https://granitestatereport.com/2026/12/11/house-stock-trading-bills-hr-11235-passed-hr-11236-failed-pappas-goodlander-voted-yes-both/",
+   "trust": 3,
+   "lean": "Local news site",
+   "view": "Small outlet, but it sets out both bills and both roll calls side by side."
+  },
+  "cap": {
+   "name": "Capitol Markets, July stock trading vote",
+   "url": "https://capitolmarkets.org/research/stock-trading-ban-vote",
+   "trust": 3,
+   "lean": "Watchdog site",
+   "view": "Useful vote table, limited to members who disclosed trades."
+  },
+  "ncc": {
+   "name": "National Constitution Center, Supreme Court year in review",
+   "url": "https://constitutioncenter.org/blog/the-supreme-court-year-in-review-a-tale-of-two-dockets",
+   "trust": 5,
+   "lean": "Nonpartisan by charter",
+   "view": "Presents both sides of constitutional disputes. My first choice for court rulings."
+  },
+  "pell": {
+   "name": "Education Department, Workforce Pell rule",
+   "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-issues-final-rule-create-new-workforce-pell-grant-program",
+   "trust": 3,
+   "lean": "Government press release",
+   "view": "Reliable on what the program does. It uses the administration's preferred name for the law."
+  },
+  "wm": {
+   "name": "Washington Monthly, apprenticeship goal",
+   "url": "https://washingtonmonthly.com/2025/12/04/trump-one-million-apprenticeships-broken-promise/",
+   "trust": 3,
+   "lean": "Leans left",
+   "view": "An opinion magazine. The figures are specific, but it is a year old and written to criticize."
+  },
+  "wtrump": {
+   "name": "Wikipedia, second Trump presidency",
+   "url": "https://en.wikipedia.org/wiki/Second_presidency_of_Donald_Trump",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original sources. Editors argue over framing, so I avoid its adjectives."
+  },
+  "wvance": {
+   "name": "Wikipedia, JD Vance",
+   "url": "https://en.wikipedia.org/wiki/JD_Vance",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original sources."
+  },
+  "wjohnson": {
+   "name": "Wikipedia, Mike Johnson",
+   "url": "https://en.wikipedia.org/wiki/Mike_Johnson",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original sources."
+  },
+  "wthune": {
+   "name": "Wikipedia, John Thune",
+   "url": "https://en.wikipedia.org/wiki/John_Thune",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original sources."
+  },
+  "wschumer": {
+   "name": "Wikipedia, Chuck Schumer",
+   "url": "https://en.wikipedia.org/wiki/Chuck_Schumer",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original sources."
+  },
+  "wjeffries": {
+   "name": "Wikipedia, Hakeem Jeffries",
+   "url": "https://en.wikipedia.org/wiki/Hakeem_Jeffries",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original sources."
+  },
+  "wjordan": {
+   "name": "Wikipedia, Jim Jordan",
+   "url": "https://en.wikipedia.org/wiki/Jim_Jordan",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original sources."
+  },
+  "wroad": {
+   "name": "Wikipedia, 21st Century ROAD to Housing Act",
+   "url": "https://en.wikipedia.org/wiki/21st_Century_ROAD_to_Housing_Act",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for the timeline of the bill."
+  },
+  "wrost": {
+   "name": "Wikipedia, rosters of the 120th Congress, governors and state officers",
+   "url": "https://en.wikipedia.org/wiki/120th_United_States_Congress",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "The state pages are built from these lists. Totals match the reported 260 to 175 House and 56 to 44 Senate."
+  },
+  "leg": {
+   "name": "congress-legislators, public data on GitHub",
+   "url": "https://github.com/unitedstates/congress-legislators",
+   "trust": 4,
+   "lean": "Volunteer written, nonpartisan",
+   "view": "Widely used by newsrooms. I used it to mark who is new and who is leaving."
+  },
+  "infl": {
+   "name": "MacroMaps, inflation by country",
+   "url": "https://macromaps.app/countries",
+   "trust": 3,
+   "lean": "Data site",
+   "view": "A small site that repeats official statistics. Handy for comparing countries on the same month, but not the original source."
+  },
+  "cpi25": {
+   "name": "Transparency International, 2025 corruption index",
+   "url": "https://www.tinepal.org/wp-content/uploads/2026/02/CPI-2025-Results.pdf",
+   "trust": 4,
+   "lean": "Independent, survey based",
+   "view": "The best known corruption ranking. It measures how corrupt experts and business people think a country is, not proven cases."
+  },
+  "rsf": {
+   "name": "Reporters Without Borders press index, on Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/World_Press_Freedom_Index",
+   "trust": 4,
+   "lean": "Press freedom group",
+   "view": "A careful survey run by a group that campaigns for journalists. The copy I used is on Wikipedia."
+  },
+  "fh": {
+   "name": "Freedom House scores, on Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Freedom_in_the_World",
+   "trust": 4,
+   "lean": "Pro-democracy, largely U.S. funded",
+   "view": "Consistent method over decades. Critics say it reflects an American idea of freedom."
+  },
+  "ccpi": {
+   "name": "Climate Change Performance Index, on Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Climate_Change_Performance_Index",
+   "trust": 4,
+   "lean": "Environmental groups",
+   "view": "Ranks results and policy. It is run by groups that want faster climate action, so it grades hard."
+  },
+  "hom": {
+   "name": "United Nations homicide figures, on Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_intentional_homicide_rate",
+   "trust": 4,
+   "lean": "United Nations data",
+   "view": "Governments report their own numbers and the years differ, so treat small gaps with care."
+  },
+  "wxi": {
+   "name": "Wikipedia, Xi Jinping",
+   "url": "https://en.wikipedia.org/wiki/Xi_Jinping",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wmodi": {
+   "name": "Wikipedia, Narendra Modi",
+   "url": "https://en.wikipedia.org/wiki/Narendra_Modi",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wputin": {
+   "name": "Wikipedia, Vladimir Putin",
+   "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wmacron": {
+   "name": "Wikipedia, Emmanuel Macron",
+   "url": "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wmerz": {
+   "name": "Wikipedia, Friedrich Merz",
+   "url": "https://en.wikipedia.org/wiki/Friedrich_Merz",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wtak": {
+   "name": "Wikipedia, Sanae Takaichi",
+   "url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wcarney": {
+   "name": "Wikipedia, Mark Carney",
+   "url": "https://en.wikipedia.org/wiki/Mark_Carney",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wlula": {
+   "name": "Wikipedia, Lula da Silva",
+   "url": "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wlula2": {
+   "name": "Wikipedia, second presidency of Lula",
+   "url": "https://en.wikipedia.org/wiki/Second_presidency_of_Lula_da_Silva",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wshein": {
+   "name": "Wikipedia, Claudia Sheinbaum",
+   "url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "wzel": {
+   "name": "Wikipedia, Volodymyr Zelenskyy",
+   "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+   "trust": 3,
+   "lean": "Volunteer written",
+   "view": "Good for dates and for finding original reports. Anyone can edit it, so I avoid leaning on it for disputed claims."
+  },
+  "cn27": {
+   "name": "The Express Tribune, China's 2027 priorities",
+   "url": "https://tribune.com.pk/story/2644955/china-sets-out-2027-economic-priorities-puts-domestic-demand-and-jobs-first",
+   "trust": 3,
+   "lean": "Mainstream news, Pakistan",
+   "view": "A summary of Beijing's own statement, so it says what is planned and not whether it is real."
+  },
+  "icn": {
+   "name": "Inside Climate News, China's coal and renewables",
+   "url": "https://insideclimatenews.org/news/12062026/china-coal-power-generation-grows/",
+   "trust": 4,
+   "lean": "Climate news, leans left",
+   "view": "Specialist reporters with figures from named research groups."
+  },
+  "injobs": {
+   "name": "News Minimalist, India's growth and jobs",
+   "url": "https://www.newsminimalist.com/articles/indias-economy-booms-but-modi-criticizes-industry-for-job-shortages-db6e6982",
+   "trust": 3,
+   "lean": "News summary service",
+   "view": "A short digest of other reporting. I use it for three headline figures."
+  },
+  "bonds": {
+   "name": "Scroll.in, electoral bond money",
+   "url": "https://scroll.in/article/1063738/in-charts-bjp-received-more-than-50-of-all-electoral-bond-donations-since-its-launch",
+   "trust": 3,
+   "lean": "Leans left, critical of Modi",
+   "view": "A critical outlet, but the totals come from official filings."
+  },
+  "modiaff": {
+   "name": "The Tribune, Modi's election affidavit",
+   "url": "https://www.tribuneindia.com/news/india/pm-modi-declares-assets-worth-rs-3-crore-doesnt-own-house-or-car-621186",
+   "trust": 4,
+   "lean": "Mainstream news, India",
+   "view": "Reports a sworn filing."
+  },
+  "incodes": {
+   "name": "Economic Laws Practice, India's labour codes",
+   "url": "https://elplaw.in/wp-content/uploads/2026/02/Budget-Buzz-Labour-and-Employment.pdf",
+   "trust": 4,
+   "lean": "Law firm, business clients",
+   "view": "Written for employers. Used for the state of the law."
+  },
+  "rubud": {
+   "name": "NEST Centre, Russia's 2027 budget",
+   "url": "https://nestcentre.org/russias-2027-budget-squeezes-everything-else/?print=print",
+   "trust": 3,
+   "lean": "Critical of the Kremlin",
+   "view": "A research group opposed to the Russian government. The budget figures are Moscow's own."
+  },
+  "frbud": {
+   "name": "Political.org, France's 2027 budget",
+   "url": "https://political.org/2026/12/21/france-passes-2027-budget-emmanuel-macrons-last-after-government-survives-final-no-confidence-votes/",
+   "trust": 3,
+   "lean": "News site",
+   "view": "Little known to me. I use it for the vote and the deficit figures."
+  },
+  "frwealth": {
+   "name": "The Local, Macron's declared income",
+   "url": "https://thelocal.fr/20261219/macron-earns-more-than-1-million-in-second-term",
+   "trust": 4,
+   "lean": "English-language news, France",
+   "view": "Reports the filing in the Official Journal."
+  },
+  "dereform": {
+   "name": "KFGO, why Berlin's reforms stalled",
+   "url": "https://kfgo.com/2026/12/15/analysis-berlins-economic-reform-drive-stalls-as-pressure-from-far-right-rises/",
+   "trust": 4,
+   "lean": "News agency analysis",
+   "view": "An analysis piece, clearly marked as one."
+  },
+  "degov": {
+   "name": "German government, reform package",
+   "url": "https://www.bundesregierung.de/breg-en/news/pension-job-market-tax-reforms-2445962",
+   "trust": 2,
+   "lean": "Government describing itself",
+   "view": "Reliable for what was promised, not for whether it worked."
+  },
+  "jptax": {
+   "name": "Daily Maverick, Japan's food tax cut",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-14-japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi/",
+   "trust": 4,
+   "lean": "Mainstream news",
+   "view": "Clear on cost and on what is still unfunded."
+  },
+  "jpdon": {
+   "name": "Asia Times, Takaichi's party donations",
+   "url": "https://asiatimes.com/2025/12/prime-minister-takaichi-faces-scrutiny-over-publicity-spending-and-company-donations/",
+   "trust": 3,
+   "lean": "Regional news and opinion",
+   "view": "Repeats reporting by Japan's public broadcaster."
+  },
+  "jpassets": {
+   "name": "Adnkronos and Jiji Press, Japanese cabinet assets",
+   "url": "https://english.adnkronos.com/2025/12/05/takaichi-cabinet-members-assets-average-66-41-m-yen-excl-deposits/",
+   "trust": 4,
+   "lean": "News agency",
+   "view": "Reports the government's own disclosure."
+  },
+  "cascreen": {
+   "name": "CP24, Carney's ethics filing",
+   "url": "https://www.cp24.com/news/canada/2025/07/11/carneys-ethics-filing-reveals-details-of-conflict-of-interest-screen-on-brookfield/",
+   "trust": 4,
+   "lean": "Mainstream news, Canada",
+   "view": "Reports the filing and the criticism of it."
+  },
+  "caclim": {
+   "name": "BNN Bloomberg, Carney's climate cuts",
+   "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/21/mark-carney-faces-backlash-after-cutting-trudeau-era-climate-policy/",
+   "trust": 4,
+   "lean": "Mainstream business news",
+   "view": "Quotes critics and defenders."
+  },
+  "caemit": {
+   "name": "NetNewsLedger, Canada's emissions projection",
+   "url": "https://netnewsledger.com/2026/12/22/federal-climate-report-projects-canada-will-miss-2030-emissions-goal",
+   "trust": 3,
+   "lean": "Local news, Canada",
+   "view": "A small outlet summarizing a federal report."
+  },
+  "cadef": {
+   "name": "BNN Bloomberg, Canada's deficit",
+   "url": "https://www.bnnbloomberg.ca/business/politics/2026/06/04/canadas-deficit-doubled-over-the-last-fiscal-year-budget-watchdog-estimates/",
+   "trust": 4,
+   "lean": "Mainstream business news",
+   "view": "Passes along figures from the independent budget watchdog."
+  },
+  "brpol": {
+   "name": "The Rio Times, issues in the 2026 election",
+   "url": "https://www.riotimesonline.com/lula-vs-flavio-bolsonaro-issues-2026/",
+   "trust": 3,
+   "lean": "Business news, leans right",
+   "view": "Written for investors. Useful on policy detail."
+  },
+  "brson": {
+   "name": "The Rio Times, inquiries into Lula's son",
+   "url": "https://www.riotimesonline.com/lulas-son-becomes-his-biggest-campaign-liability",
+   "trust": 3,
+   "lean": "Business news, leans right",
+   "view": "Careful to say what is unproven and that Lula himself is not a target."
+  },
+  "brwealth": {
+   "name": "Jornal do Comércio, Lula's declared assets",
+   "url": "https://www.jornaldocomercio.com/politica/2026/08/1259081-lula-declara-ao-tse-patrimonio-de-rs-47-milhoes-valor-35-menor-do-que-em-2022.html",
+   "trust": 4,
+   "lean": "Mainstream news, Brazil",
+   "view": "Reports the election court filing. In Portuguese."
+  },
+  "brtax": {
+   "name": "Courthouse News, Brazil's income tax law",
+   "url": "https://www.courthousenews.com/brazil-enacts-tax-reform-with-new-exemptions-minimum-rate-for-top-earners/",
+   "trust": 4,
+   "lean": "Legal news",
+   "view": "Plain reporting on the law."
+  },
+  "mxatl": {
+   "name": "Atlantic Council, Sheinbaum's first year",
+   "url": "https://www.atlanticcouncil.org/blogs/new-atlanticist/how-long-can-sheinbaum-keep-her-first-year-momentum-going-in-mexico/",
+   "trust": 4,
+   "lean": "Centrist, U.S. foreign policy",
+   "view": "Balanced, and it lists problems the government leaves out."
+  },
+  "mxhom": {
+   "name": "Mexico News Daily, daily homicides",
+   "url": "https://mexiconewsdaily.com/politics/daily-homicides-lowest-rate-trump-meeting-g20-mananera-recapped/",
+   "trust": 3,
+   "lean": "English-language news, Mexico",
+   "view": "Repeats figures from the president's press conference. They are the government's count."
+  },
+  "mxhouse": {
+   "name": "Mexican presidency, housing program",
+   "url": "https://www.proyectosmexico.gob.mx/en/274000-housing-units-under-construction/",
+   "trust": 2,
+   "lean": "Government describing itself",
+   "view": "A press release. Good for the target, weaker as proof of progress."
+  },
+  "mxwealth": {
+   "name": "Zeta, Sheinbaum's asset declaration",
+   "url": "https://zetatijuana.com/2026/05/sheinbaum-mantiene-su-patrimonio-sin-cambios-y-reporta-ingresos-anuales-de-1-7-millones-de-pesos/",
+   "trust": 4,
+   "lean": "Independent news, Mexico",
+   "view": "Compares three years of filings. In Spanish."
+  },
+  "uanv": {
+   "name": "NV, Ukraine's political year in review",
+   "url": "https://english.nv.ua/nation/ukraine-s-political-year-in-review-zelenskyy-zaluzhnyi-and-10-defining-developments-of-2026-50670136.html",
+   "trust": 3,
+   "lean": "Independent news, Ukraine",
+   "view": "Names cases against people close to the president, which is a good sign of independence in wartime."
+  },
+  "uapan": {
+   "name": "OCCRP, Zelenskyy's offshore holdings",
+   "url": "https://occrp.org/en/the-pandora-papers/pandora-papers-reveal-offshore-holdings-of-ukrainian-president-and-his-inner-circle",
+   "trust": 4,
+   "lean": "Investigative reporters",
+   "view": "Based on leaked documents, and clear about what they do not show."
+  }
+ },
+ "cabinet": [
+  {
+   "office": "Secretary of State",
+   "name": "Marco Rubio",
+   "since": "January 21, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of the Treasury",
+   "name": "Scott Bessent",
+   "since": "January 28, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Defense",
+   "name": "Pete Hegseth",
+   "since": "January 25, 2025",
+   "acting": false
+  },
+  {
+   "office": "Attorney General",
+   "name": "Todd Blanche",
+   "since": "April 2, 2026",
+   "acting": false
+  },
+  {
+   "office": "Secretary of the Interior",
+   "name": "Doug Burgum",
+   "since": "February 1, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Agriculture",
+   "name": "Brooke Rollins",
+   "since": "February 13, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Commerce",
+   "name": "Howard Lutnick",
+   "since": "February 21, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Labor",
+   "name": "Keith Sonderling",
+   "since": "April 20, 2026",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Health and Human Services",
+   "name": "Robert F. Kennedy Jr.",
+   "since": "February 13, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Housing and Urban Development",
+   "name": "Scott Turner",
+   "since": "February 5, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Transportation",
+   "name": "Sean Duffy",
+   "since": "January 28, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Energy",
+   "name": "Chris Wright",
+   "since": "February 4, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Education",
+   "name": "Linda McMahon",
+   "since": "March 3, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Veterans Affairs",
+   "name": "Doug Collins",
+   "since": "February 5, 2025",
+   "acting": false
+  },
+  {
+   "office": "Secretary of Homeland Security",
+   "name": "Markwayne Mullin",
+   "since": "March 24, 2026",
+   "acting": false
+  },
+  {
+   "office": "Administrator of the Environmental Protection Agency",
+   "name": "Lee Zeldin",
+   "since": "January 29, 2025",
+   "acting": false
+  },
+  {
+   "office": "Director of the Office of Management and Budget",
+   "name": "Russell Vought",
+   "since": "February 7, 2025",
+   "acting": false
+  },
+  {
+   "office": "Director of National Intelligence",
+   "name": "Jay Clayton",
+   "since": "August 3, 2026",
+   "acting": false
+  },
+  {
+   "office": "Director of the Central Intelligence Agency",
+   "name": "John Ratcliffe",
+   "since": "January 23, 2025",
+   "acting": false
+  },
+  {
+   "office": "Trade Representative",
+   "name": "Jamieson Greer",
+   "since": "February 27, 2025",
+   "acting": false
+  },
+  {
+   "office": "Administrator of the Small Business Administration",
+   "name": "Kelly Loeffler",
+   "since": "February 20, 2025",
+   "acting": false
+  },
+  {
+   "office": "White House Chief of Staff",
+   "name": "Stephen Miller",
+   "since": "November 9, 2026",
+   "acting": false
+  }
+ ],
+ "court": [
+  {
+   "name": "John Roberts",
+   "by": "George W. Bush",
+   "party": "R",
+   "vote": "78–22",
+   "since": "2005"
+  },
+  {
+   "name": "Clarence Thomas",
+   "by": "George H. W. Bush",
+   "party": "R",
+   "vote": "52–48",
+   "since": "1991"
+  },
+  {
+   "name": "Samuel Alito",
+   "by": "George W. Bush",
+   "party": "R",
+   "vote": "58–42",
+   "since": "2006"
+  },
+  {
+   "name": "Sonia Sotomayor",
+   "by": "Barack Obama",
+   "party": "D",
+   "vote": "68–31",
+   "since": "2009"
+  },
+  {
+   "name": "Elena Kagan",
+   "by": "Barack Obama",
+   "party": "D",
+   "vote": "63–37",
+   "since": "2010"
+  },
+  {
+   "name": "Neil Gorsuch",
+   "by": "Donald Trump",
+   "party": "R",
+   "vote": "54–45",
+   "since": "2017"
+  },
+  {
+   "name": "Brett Kavanaugh",
+   "by": "Donald Trump",
+   "party": "R",
+   "vote": "50–48",
+   "since": "2018"
+  },
+  {
+   "name": "Amy Coney Barrett",
+   "by": "Donald Trump",
+   "party": "R",
+   "vote": "52–48",
+   "since": "2020"
+  },
+  {
+   "name": "Ketanji Brown Jackson",
+   "by": "Joe Biden",
+   "party": "D",
+   "vote": "53–47",
+   "since": "2022"
+  }
+ ],
+ "rulings": [
+  {
+   "case": "Trump v. Slaughter",
+   "held": "A president may fire members of independent agencies such as the FTC.",
+   "vote": "6 to 3, opinion by Roberts"
+  },
+  {
+   "case": "Trump v. Cook",
+   "held": "A Federal Reserve governor keeps the job while a lawsuit over the firing goes on.",
+   "vote": "5 to 4, opinion by Roberts"
+  },
+  {
+   "case": "Learning Resources v. Trump",
+   "held": "The emergency powers law does not let a president impose tariffs.",
+   "vote": "Opinion by Roberts"
+  },
+  {
+   "case": "Trump v. Barbara",
+   "held": "The order ending birthright citizenship for some children is struck down.",
+   "vote": "Opinion by Roberts"
+  },
+  {
+   "case": "Louisiana v. Callais",
+   "held": "States have less room to use race when drawing election districts.",
+   "vote": "Opinion by Alito, dissent by Kagan"
+  },
+  {
+   "case": "West Virginia v. B.P.J.",
+   "held": "States may bar transgender girls from girls' school sports.",
+   "vote": "Divided court"
+  },
+  {
+   "case": "United States v. Hemani",
+   "held": "A person cannot be prosecuted just for having both a gun and a controlled substance.",
+   "vote": "Unanimous"
+  }
+ ],
+ "races": [
+  {
+   "abbr": "KY",
+   "state": "Kentucky",
+   "now": "Andy Beshear (D) is term-limited",
+   "candidates": [
+    "Rocky Adkins (D)",
+    "Jacqueline Coleman (D)",
+    "James Comer (R)",
+    "Rick Hardin (R)",
+    "Charles Martin (R)",
+    "Brett St. Amand (R)",
+    "Geary Cooney Jr. (I)",
+    "Jonathan Hay (I)",
+    "Katie Dapkus (Kentucky Party)"
+   ],
+   "rating": "Leans Republican"
+  },
+  {
+   "abbr": "LA",
+   "state": "Louisiana",
+   "now": "Jeff Landry (R) has not said whether he will run",
+   "candidates": [
+    "Gary Crockett (D)",
+    "Dustin Granger (D)"
+   ],
+   "rating": "Leans Republican"
+  },
+  {
+   "abbr": "MS",
+   "state": "Mississippi",
+   "now": "Tate Reeves (R) is term-limited",
+   "candidates": [
+    "Chuck Espy (D)",
+    "Ivana Williams (D)",
+    "Priscilla Williams-Till (D)",
+    "Lynn Fitch (R)",
+    "Andy Gipson (R)",
+    "Philip Gunn (R)",
+    "Shad White (R)"
+   ],
+   "rating": "Leans Republican"
+  }
+ ]
+}

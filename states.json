@@ -1,0 +1,5571 @@
+{
+"Alabama": {
+"abbr": "AL",
+"gov": {
+"name": "Kay Ivey",
+"party": "R",
+"since": "2017-04-10",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Will Ainsworth",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Steve Marshall",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Wes Allen",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Barry Moore",
+"party": "R",
+"note": "",
+"new": true
+},
+{
+"name": "Katie Britt",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Jerry Carl",
+"party": "R",
+"district": "1",
+"new": true
+},
+{
+"name": "Shomari Figures",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Mike Rogers",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Robert Aderholt",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Dale Strong",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Gary Palmer",
+"party": "R",
+"district": "6"
+},
+{
+"name": "Terri Sewell",
+"party": "D",
+"district": "7"
+}
+],
+"leaving": [
+{
+"name": "Tommy Tuberville",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Barry Moore",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Tommy Tuberville",
+"party": "Republican",
+"pct": 51.8,
+"won": true
+},
+{
+"name": "Doug Jones",
+"party": "Democratic",
+"pct": 47.9,
+"won": false
+}
+]
+},
+"Alaska": {
+"abbr": "AK",
+"gov": {
+"name": "Jonathan Kreiss-Tomkins",
+"party": "D",
+"since": "2026-12-07",
+"end": "2030"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Zac Johnson",
+"party": "I"
+},
+{
+"office": "Attorney general",
+"name": "Jim Torgerson",
+"party": "I"
+}
+],
+"senate": [
+{
+"name": "Mary Peltola",
+"party": "D",
+"note": "",
+"new": true
+},
+{
+"name": "Lisa Murkowski",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Nick Begich III",
+"party": "R",
+"district": "AL"
+}
+],
+"leaving": [
+{
+"name": "Dan Sullivan",
+"party": "R",
+"office": "Senate"
+}
+],
+"gov2026": [
+{
+"name": "Jonathan Kreiss-Tomkins",
+"party": "Democratic",
+"pct": 51.1,
+"won": true
+},
+{
+"name": "Bernadette Wilson",
+"party": "Republican",
+"pct": 27.9,
+"won": false
+},
+{
+"name": "Dave Bronson",
+"party": "Republican",
+"pct": 13.6,
+"won": false
+},
+{
+"name": "Treg Taylor",
+"party": "Republican",
+"pct": 7.2,
+"won": false
+}
+]
+},
+"Arizona": {
+"abbr": "AZ",
+"gov": {
+"name": "Katie Hobbs",
+"party": "D",
+"since": "2023-01-02",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Attorney general",
+"name": "Kris Mayes",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Adrian Fontes",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Ruben Gallego",
+"party": "D",
+"note": ""
+},
+{
+"name": "Mark Kelly",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Amish Shah",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Eli Crane",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Yassamin Ansari",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Greg Stanton",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Mark Lamb",
+"party": "R",
+"district": "5",
+"new": true
+},
+{
+"name": "JoAnna Mendoza",
+"party": "D",
+"district": "6",
+"new": true
+},
+{
+"name": "Adelita Grijalva",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Abraham Hamadeh",
+"party": "R",
+"district": "8"
+},
+{
+"name": "Paul Gosar",
+"party": "R",
+"district": "9"
+}
+],
+"leaving": [
+{
+"name": "David Schweikert",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Andy Biggs",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Juan Ciscomani",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Katie Hobbs",
+"party": "Democratic",
+"pct": 55.7,
+"won": true
+},
+{
+"name": "Andy Biggs",
+"party": "Republican",
+"pct": 42.5,
+"won": false
+}
+]
+},
+"Arkansas": {
+"abbr": "AR",
+"gov": {
+"name": "Sarah Huckabee Sanders",
+"party": "R",
+"since": "2023-01-10",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Leslie Rutledge",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Tim Griffin",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Cole Jester",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Tom Cotton",
+"party": "R",
+"note": ""
+},
+{
+"name": "John Boozman",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Rick Crawford",
+"party": "R",
+"district": "1"
+},
+{
+"name": "French Hill",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Steve Womack",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Bruce Westerman",
+"party": "R",
+"district": "4"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Sarah Huckabee Sanders",
+"party": "Republican",
+"pct": 53.8,
+"won": true
+},
+{
+"name": "Fredrick Love",
+"party": "Democratic",
+"pct": 38.6,
+"won": false
+},
+{
+"name": "Colt Shelby",
+"party": "Libertarian",
+"pct": 7.5,
+"won": false
+}
+]
+},
+"California": {
+"abbr": "CA",
+"gov": {
+"name": "Gavin Newsom",
+"party": "D",
+"since": "2019-01-07",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Eleni Kounalakis",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Rob Bonta",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Shirley Weber",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Adam Schiff",
+"party": "D",
+"note": ""
+},
+{
+"name": "Alex Padilla",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Mike McGuire",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Jared Huffman",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Ami Bera",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Eric Jones",
+"party": "D",
+"district": "4",
+"new": true
+},
+{
+"name": "Tom McClintock",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Richard Pan",
+"party": "D",
+"district": "6",
+"new": true
+},
+{
+"name": "Doris Matsui",
+"party": "D",
+"district": "7"
+},
+{
+"name": "John Garamendi",
+"party": "D",
+"district": "8"
+},
+{
+"name": "Josh Harder",
+"party": "D",
+"district": "9"
+},
+{
+"name": "Mark DeSaulnier",
+"party": "D",
+"district": "10"
+},
+{
+"name": "Scott Wiener",
+"party": "D",
+"district": "11",
+"new": true
+},
+{
+"name": "Lateefah Simon",
+"party": "D",
+"district": "12"
+},
+{
+"name": "Adam Gray",
+"party": "D",
+"district": "13"
+},
+{
+"name": "Aisha Wahab",
+"party": "D",
+"district": "14"
+},
+{
+"name": "Kevin Mullin",
+"party": "D",
+"district": "15"
+},
+{
+"name": "Sam Liccardo",
+"party": "D",
+"district": "16"
+},
+{
+"name": "Ro Khanna",
+"party": "D",
+"district": "17"
+},
+{
+"name": "Zoe Lofgren",
+"party": "D",
+"district": "18"
+},
+{
+"name": "Jimmy Panetta",
+"party": "D",
+"district": "19"
+},
+{
+"name": "Vince Fong",
+"party": "R",
+"district": "20"
+},
+{
+"name": "Jim Costa",
+"party": "D",
+"district": "21"
+},
+{
+"name": "Randy Villegas",
+"party": "D",
+"district": "22",
+"new": true
+},
+{
+"name": "Jay Obernolte",
+"party": "R",
+"district": "23"
+},
+{
+"name": "Salud Carbajal",
+"party": "D",
+"district": "24"
+},
+{
+"name": "Raul Ruiz",
+"party": "D",
+"district": "25"
+},
+{
+"name": "Jacqui Irwin",
+"party": "D",
+"district": "26",
+"new": true
+},
+{
+"name": "George T. Whitesides",
+"party": "D",
+"district": "27"
+},
+{
+"name": "Judy Chu",
+"party": "D",
+"district": "28"
+},
+{
+"name": "Luz Rivas",
+"party": "D",
+"district": "29"
+},
+{
+"name": "Laura Friedman",
+"party": "D",
+"district": "30"
+},
+{
+"name": "Gil Cisneros",
+"party": "D",
+"district": "31"
+},
+{
+"name": "Brad Sherman",
+"party": "D",
+"district": "32"
+},
+{
+"name": "Pete Aguilar",
+"party": "D",
+"district": "33"
+},
+{
+"name": "Angela Gonzales-Torres",
+"party": "D",
+"district": "34"
+},
+{
+"name": "Norma Torres",
+"party": "D",
+"district": "35"
+},
+{
+"name": "Ted Lieu",
+"party": "D",
+"district": "36"
+},
+{
+"name": "Sydney Kamlager-Dove",
+"party": "D",
+"district": "37"
+},
+{
+"name": "Hilda Solis",
+"party": "D",
+"district": "38",
+"new": true
+},
+{
+"name": "Mark Takano",
+"party": "D",
+"district": "39"
+},
+{
+"name": "Ken Calvert",
+"party": "R",
+"district": "40"
+},
+{
+"name": "Linda Sánchez",
+"party": "D",
+"district": "41"
+},
+{
+"name": "Robert Garcia",
+"party": "D",
+"district": "42"
+},
+{
+"name": "Maxine Waters",
+"party": "D",
+"district": "43"
+},
+{
+"name": "Nanette Barragán",
+"party": "D",
+"district": "44"
+},
+{
+"name": "Derek Tran",
+"party": "D",
+"district": "45"
+},
+{
+"name": "Lou Correa",
+"party": "D",
+"district": "46"
+},
+{
+"name": "Dave Min",
+"party": "D",
+"district": "47"
+},
+{
+"name": "Marni von Wilpert",
+"party": "D",
+"district": "48",
+"new": true
+},
+{
+"name": "Mike Levin",
+"party": "D",
+"district": "49"
+},
+{
+"name": "Scott Peters",
+"party": "D",
+"district": "50"
+},
+{
+"name": "Sara Jacobs",
+"party": "D",
+"district": "51"
+},
+{
+"name": "Juan Vargas",
+"party": "D",
+"district": "52"
+}
+],
+"leaving": [
+{
+"name": "Nancy Pelosi",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Mike Thompson",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Julia Brownley",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Darrell Issa",
+"party": "R",
+"office": "House"
+},
+{
+"name": "David G. Valadao",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Young Kim",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Kevin Kiley",
+"party": "I",
+"office": "House"
+},
+{
+"name": "James Gallagher",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Xavier Becerra",
+"party": "Democratic",
+"pct": 65.7,
+"won": true
+},
+{
+"name": "Steve Hilton",
+"party": "Republican",
+"pct": 34.3,
+"won": false
+}
+]
+},
+"Colorado": {
+"abbr": "CO",
+"gov": {
+"name": "Jared Polis",
+"party": "D",
+"since": "2019-01-08",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Dianne Primavera",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Phil Weiser",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Jena Griswold",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "John Hickenlooper",
+"party": "D",
+"note": ""
+},
+{
+"name": "Michael Bennet",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Melat Kiros",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Joe Neguse",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Jeff Hurd",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Eileen Laubacher",
+"party": "D",
+"district": "4",
+"new": true
+},
+{
+"name": "Jessica Killin",
+"party": "D",
+"district": "5",
+"new": true
+},
+{
+"name": "Jason Crow",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Brittany Pettersen",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Manny Rutinel",
+"party": "D",
+"district": "8",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Diana DeGette",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Jeff Crank",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Gabe Evans",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Phil Weiser",
+"party": "Democratic",
+"pct": 61.1,
+"won": true
+},
+{
+"name": "Victor Marx",
+"party": "Republican",
+"pct": 33.2,
+"won": false
+}
+]
+},
+"Connecticut": {
+"abbr": "CT",
+"gov": {
+"name": "Ned Lamont",
+"party": "D",
+"since": "2019-01-09",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Susan Bysiewicz",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "William Tong",
+"party": "D"
+},
+{
+"office": "Secretary of the State",
+"name": "Stephanie Thomas",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Chris Murphy",
+"party": "D",
+"note": ""
+},
+{
+"name": "Richard Blumenthal",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Luke Bronin",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Joe Courtney",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Rosa DeLauro",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Jim Himes",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Jahana Hayes",
+"party": "D",
+"district": "5"
+}
+],
+"leaving": [
+{
+"name": "John B. Larson",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Ned Lamont",
+"party": "Democratic",
+"pct": 59.6,
+"won": true
+},
+{
+"name": "Ryan Fazio",
+"party": "Republican",
+"pct": 40.4,
+"won": false
+}
+]
+},
+"Delaware": {
+"abbr": "DE",
+"gov": {
+"name": "Matt Meyer",
+"party": "D",
+"since": "2025-01-21",
+"end": "2029"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Kyle Evans Gay",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Kathy Jennings",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Charuni Patibanda-Sanchez",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Lisa Blunt Rochester",
+"party": "D",
+"note": ""
+},
+{
+"name": "Chris Coons",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Sarah McBride",
+"party": "D",
+"district": "AL"
+}
+],
+"leaving": []
+},
+"Florida": {
+"abbr": "FL",
+"gov": {
+"name": "Ron DeSantis",
+"party": "R",
+"since": "2019-01-08",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Jay Collins",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "James Uthmeier",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Cord Byrd",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Rick Scott",
+"party": "R",
+"note": ""
+},
+{
+"name": "Ashley Moody",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Jimmy Patronis",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Austin Rogers",
+"party": "R",
+"district": "2",
+"new": true
+},
+{
+"name": "Kat Cammack",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Aaron Bean",
+"party": "R",
+"district": "4"
+},
+{
+"name": "John Rutherford",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Randy Fine",
+"party": "R",
+"district": "6"
+},
+{
+"name": "Ryan Elijah",
+"party": "R",
+"district": "7",
+"new": true
+},
+{
+"name": "Mike Haridopolos",
+"party": "R",
+"district": "8"
+},
+{
+"name": "Darren Soto",
+"party": "D",
+"district": "9"
+},
+{
+"name": "Maxwell Frost",
+"party": "D",
+"district": "10"
+},
+{
+"name": "Joe Strada",
+"party": "R",
+"district": "11",
+"new": true
+},
+{
+"name": "Gus Bilirakis",
+"party": "R",
+"district": "12"
+},
+{
+"name": "Anna Paulina Luna",
+"party": "R",
+"district": "13"
+},
+{
+"name": "Kathy Castor",
+"party": "D",
+"district": "14"
+},
+{
+"name": "Laurel Lee",
+"party": "R",
+"district": "15"
+},
+{
+"name": "Sydney Gruters",
+"party": "R",
+"district": "16",
+"new": true
+},
+{
+"name": "Greg Steube",
+"party": "R",
+"district": "17"
+},
+{
+"name": "Scott Franklin",
+"party": "R",
+"district": "18"
+},
+{
+"name": "Jim Schwartzel",
+"party": "R",
+"district": "19",
+"new": true
+},
+{
+"name": "Debbie Wasserman Schultz",
+"party": "D",
+"district": "20"
+},
+{
+"name": "Brian Mast",
+"party": "R",
+"district": "21"
+},
+{
+"name": "Pia Dandiya",
+"party": "D",
+"district": "22",
+"new": true
+},
+{
+"name": "Lois Frankel",
+"party": "D",
+"district": "23"
+},
+{
+"name": "Oliver Gilbert",
+"party": "D",
+"district": "24",
+"new": true
+},
+{
+"name": "Jared Moskowitz",
+"party": "D",
+"district": "25"
+},
+{
+"name": "Mario Díaz-Balart",
+"party": "R",
+"district": "26"
+},
+{
+"name": "María Elvira Salazar",
+"party": "R",
+"district": "27"
+},
+{
+"name": "Carlos A. Gimenez",
+"party": "R",
+"district": "28"
+}
+],
+"leaving": [
+{
+"name": "Vern Buchanan",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Daniel Webster",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Frederica S. Wilson",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Neal P. Dunn",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Byron Donalds",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Cory Mills",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Byron Donalds",
+"party": "Republican",
+"pct": 50.0,
+"won": true
+},
+{
+"name": "David Jolly",
+"party": "Democratic",
+"pct": 48.7,
+"won": false
+}
+]
+},
+"Georgia": {
+"abbr": "GA",
+"gov": {
+"name": "Brian Kemp",
+"party": "R",
+"since": "2019-01-14",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Burt Jones",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Chris Carr",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Brad Raffensperger",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Jon Ossoff",
+"party": "D",
+"note": ""
+},
+{
+"name": "Raphael Warnock",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Jim Kingston",
+"party": "R",
+"district": "1",
+"new": true
+},
+{
+"name": "Sanford Bishop",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Brian Jack",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Hank Johnson",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Nikema Williams",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Lucy McBath",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Rich McCormick",
+"party": "R",
+"district": "7"
+},
+{
+"name": "Austin Scott",
+"party": "R",
+"district": "8"
+},
+{
+"name": "Andrew Clyde",
+"party": "R",
+"district": "9"
+},
+{
+"name": "Houston Gaines",
+"party": "R",
+"district": "10",
+"new": true
+},
+{
+"name": "John Cowan",
+"party": "R",
+"district": "11",
+"new": true
+},
+{
+"name": "Rick Allen",
+"party": "R",
+"district": "12"
+},
+{
+"name": "Jasmine Clark",
+"party": "D",
+"district": "13",
+"new": true
+},
+{
+"name": "Clay Fuller",
+"party": "R",
+"district": "14"
+}
+],
+"leaving": [
+{
+"name": "Earl L. \"Buddy\" Carter",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Barry Loudermilk",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Mike Collins",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Everton Blair Jr.",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Keisha Lance Bottoms",
+"party": "Democratic",
+"pct": 54.3,
+"won": true
+},
+{
+"name": "Rick Jackson",
+"party": "Republican",
+"pct": 45.7,
+"won": false
+}
+]
+},
+"Hawaii": {
+"abbr": "HI",
+"gov": {
+"name": "Josh Green",
+"party": "D",
+"since": "2022-12-05",
+"end": "2030 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Derek Kawakami",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Matt Dvonch",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Mazie Hirono",
+"party": "D",
+"note": ""
+},
+{
+"name": "Brian Schatz",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Ed Case",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Jill Tokuda",
+"party": "D",
+"district": "2"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Josh Green",
+"party": "Democratic",
+"pct": 72.6,
+"won": true
+},
+{
+"name": "Gary Cordery",
+"party": "Republican",
+"pct": 27.4,
+"won": false
+}
+]
+},
+"Idaho": {
+"abbr": "ID",
+"gov": {
+"name": "Brad Little",
+"party": "R",
+"since": "2019-01-07",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Scott Bedke",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Raúl Labrador",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Phil McGrane",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Jim Risch",
+"party": "R",
+"note": ""
+},
+{
+"name": "Mike Crapo",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Russ Fulcher",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Mike Simpson",
+"party": "R",
+"district": "2"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Brad Little",
+"party": "Republican",
+"pct": 56.9,
+"won": true
+},
+{
+"name": "Terri Pickens",
+"party": "Democratic",
+"pct": 32.3,
+"won": false
+},
+{
+"name": "John Stegner",
+"party": "Independent",
+"pct": 7.6,
+"won": false
+}
+]
+},
+"Illinois": {
+"abbr": "IL",
+"gov": {
+"name": "JB Pritzker",
+"party": "D",
+"since": "2019-01-14",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Juliana Stratton",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Kwame Raoul",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Alexi Giannoulias",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Juliana Stratton",
+"party": "D",
+"note": "",
+"new": true
+},
+{
+"name": "Tammy Duckworth",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Jonathan Jackson",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Donna Miller",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Delia Ramirez",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Patty García",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Mike Quigley",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Sean Casten",
+"party": "D",
+"district": "6"
+},
+{
+"name": "La Shawn Ford",
+"party": "D",
+"district": "7",
+"new": true
+},
+{
+"name": "Melissa Bean",
+"party": "D",
+"district": "8",
+"new": true
+},
+{
+"name": "Daniel Biss",
+"party": "D",
+"district": "9",
+"new": true
+},
+{
+"name": "Brad Schneider",
+"party": "D",
+"district": "10"
+},
+{
+"name": "Bill Foster",
+"party": "D",
+"district": "11"
+},
+{
+"name": "Mike Bost",
+"party": "R",
+"district": "12"
+},
+{
+"name": "Nikki Budzinski",
+"party": "D",
+"district": "13"
+},
+{
+"name": "Lauren Underwood",
+"party": "D",
+"district": "14"
+},
+{
+"name": "Mary Miller",
+"party": "R",
+"district": "15"
+},
+{
+"name": "Darin LaHood",
+"party": "R",
+"district": "16"
+},
+{
+"name": "Eric Sorensen",
+"party": "D",
+"district": "17"
+}
+],
+"leaving": [
+{
+"name": "Richard J. Durbin",
+"party": "D",
+"office": "Senate"
+},
+{
+"name": "Danny K. Davis",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Janice D. Schakowsky",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Robin L. Kelly",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Raja Krishnamoorthi",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "JB Pritzker",
+"party": "Democratic",
+"pct": 60.8,
+"won": true
+},
+{
+"name": "Darren Bailey",
+"party": "Republican",
+"pct": 35.8,
+"won": false
+},
+{
+"name": "Collin Corbett",
+"party": "Independent",
+"pct": 3.4,
+"won": false
+}
+]
+},
+"Indiana": {
+"abbr": "IN",
+"gov": {
+"name": "Mike Braun",
+"party": "R",
+"since": "2025-01-13",
+"end": "2029"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Micah Beckwith",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Todd Rokita",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Diego Morales",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Jim Banks",
+"party": "R",
+"note": ""
+},
+{
+"name": "Todd Young",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Frank J. Mrvan",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Rudy Yakym",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Marlin Stutzman",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Jim Baird",
+"party": "R",
+"district": "4"
+},
+{
+"name": "J. D. Ford",
+"party": "D",
+"district": "5",
+"new": true
+},
+{
+"name": "Jefferson Shreve",
+"party": "R",
+"district": "6"
+},
+{
+"name": "André Carson",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Mark Messmer",
+"party": "R",
+"district": "8"
+},
+{
+"name": "Erin Houchin",
+"party": "R",
+"district": "9"
+}
+],
+"leaving": [
+{
+"name": "Victoria Spartz",
+"party": "R",
+"office": "House"
+}
+]
+},
+"Iowa": {
+"abbr": "IA",
+"gov": {
+"name": "Kim Reynolds",
+"party": "R",
+"since": "2017-05-24",
+"end": "2027 (retiring)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Chris Cournoyer",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Brenna Bird",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Paul Pate",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Josh Turek",
+"party": "D",
+"note": "",
+"new": true
+},
+{
+"name": "Chuck Grassley",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Christina Bohannan",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Lindsay James",
+"party": "D",
+"district": "2",
+"new": true
+},
+{
+"name": "Sarah Trone Garriott",
+"party": "D",
+"district": "3",
+"new": true
+},
+{
+"name": "Chris McGowan",
+"party": "R",
+"district": "4",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Joni Ernst",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Ashley Hinson",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Mariannette Miller-Meeks",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Randy Feenstra",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Zachary Nunn",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Rob Sand",
+"party": "Democratic",
+"pct": 55.5,
+"won": true
+},
+{
+"name": "Zach Lahn",
+"party": "Republican",
+"pct": 44.4,
+"won": false
+}
+]
+},
+"Kansas": {
+"abbr": "KS",
+"gov": {
+"name": "Laura Kelly",
+"party": "D",
+"since": "2019-01-14",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "David Toland",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Kris Kobach",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Scott Schwab",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Adam Hamilton",
+"party": "D",
+"note": "",
+"new": true
+},
+{
+"name": "Jerry Moran",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Tracey Mann",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Derek Schmidt",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Sharice Davids",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Ron Estes",
+"party": "R",
+"district": "4"
+}
+],
+"leaving": [
+{
+"name": "Roger Marshall",
+"party": "R",
+"office": "Senate"
+}
+],
+"gov2026": [
+{
+"name": "Cindy Holscher",
+"party": "Democratic",
+"pct": 50.5,
+"won": true
+},
+{
+"name": "Ty Masterson",
+"party": "Republican",
+"pct": 49.5,
+"won": false
+}
+]
+},
+"Kentucky": {
+"abbr": "KY",
+"gov": {
+"name": "Andy Beshear",
+"party": "D",
+"since": "2019-12-10",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Jacqueline Coleman",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Russell Coleman",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Michael Adams",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Andy Barr",
+"party": "R",
+"note": "",
+"new": true
+},
+{
+"name": "Rand Paul",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "James Comer",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Brett Guthrie",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Morgan McGarvey",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Ed Gallrein",
+"party": "R",
+"district": "4",
+"new": true
+},
+{
+"name": "Hal Rogers",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Zach Dembo",
+"party": "D",
+"district": "6",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Mitch McConnell",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Thomas Massie",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Andy Barr",
+"party": "R",
+"office": "House"
+}
+]
+},
+"Louisiana": {
+"abbr": "LA",
+"gov": {
+"name": "Jeff Landry",
+"party": "R",
+"since": "2024-01-08",
+"end": "2028"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Billy Nungesser",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Liz Murrill",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Nancy Landry",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Julia Letlow",
+"party": "R",
+"note": "",
+"new": true
+},
+{
+"name": "John Kennedy",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Steve Scalise",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Troy Carter",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Clay Higgins",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Mike Johnson",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Gabe Firment",
+"party": "R",
+"district": "5",
+"new": true
+},
+{
+"name": "Blake Miguez",
+"party": "R",
+"district": "6",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Bill Cassidy",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Julia Letlow",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Cleo Fields",
+"party": "D",
+"office": "House"
+}
+]
+},
+"Maine": {
+"abbr": "ME",
+"gov": {
+"name": "Janet Mills",
+"party": "D",
+"since": "2019-01-02",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Attorney general",
+"name": "Aaron Frey",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Shenna Bellows",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Angus King",
+"party": "I",
+"note": ""
+},
+{
+"name": "Troy Jackson",
+"party": "D",
+"note": "",
+"new": true
+}
+],
+"house": [
+{
+"name": "Chellie Pingree",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Paul LePage",
+"party": "R",
+"district": "2",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Susan M. Collins",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Jared F. Golden",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Hannah Pingree",
+"party": "Democratic",
+"pct": 54.2,
+"won": true
+},
+{
+"name": "Robert B. Charles",
+"party": "Republican",
+"pct": 37.7,
+"won": false
+},
+{
+"name": "Rick Bennett",
+"party": "Independent",
+"pct": 8.1,
+"won": false
+}
+]
+},
+"Maryland": {
+"abbr": "MD",
+"gov": {
+"name": "Wes Moore",
+"party": "D",
+"since": "2023-01-18",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Aruna Miller",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Anthony Brown",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Cheryl Kagan",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Angela Alsobrooks",
+"party": "D",
+"note": ""
+},
+{
+"name": "Chris Van Hollen",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Andy Harris",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Johnny Olszewski",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Sarah Elfreth",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Glenn Ivey",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Adrian Boafo",
+"party": "D",
+"district": "5",
+"new": true
+},
+{
+"name": "April McClain Delaney",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Kweisi Mfume",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Jamie Raskin",
+"party": "D",
+"district": "8"
+}
+],
+"leaving": [
+{
+"name": "Steny H. Hoyer",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Wes Moore",
+"party": "Democratic",
+"pct": 65.4,
+"won": true
+},
+{
+"name": "Dan Cox",
+"party": "Republican",
+"pct": 30.3,
+"won": false
+}
+]
+},
+"Massachusetts": {
+"abbr": "MA",
+"gov": {
+"name": "Maura Healey",
+"party": "D",
+"since": "2023-01-05",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Kim Driscoll",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Andrea Campbell",
+"party": "D"
+},
+{
+"office": "Secretary of the Commonwealth",
+"name": "Bill Galvin",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Elizabeth Warren",
+"party": "D",
+"note": ""
+},
+{
+"name": "Ed Markey",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Richard Neal",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Jim McGovern",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Lori Trahan",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Jake Auchincloss",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Katherine Clark",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Dan Koh",
+"party": "D",
+"district": "6",
+"new": true
+},
+{
+"name": "Ayanna Pressley",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Stephen Lynch",
+"party": "D",
+"district": "8"
+},
+{
+"name": "Bill Keating",
+"party": "D",
+"district": "9"
+}
+],
+"leaving": [
+{
+"name": "Seth Moulton",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Maura Healey",
+"party": "Democratic",
+"pct": 62.3,
+"won": true
+},
+{
+"name": "Mike Minogue",
+"party": "Republican",
+"pct": 34.3,
+"won": false
+},
+{
+"name": "Andrea C. James",
+"party": "Independent",
+"pct": 3.3,
+"won": false
+}
+]
+},
+"Michigan": {
+"abbr": "MI",
+"gov": {
+"name": "Gretchen Whitmer",
+"party": "D",
+"since": "2019-01-01",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Garlin Gilchrist",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Dana Nessel",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Jocelyn Benson",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Elissa Slotkin",
+"party": "D",
+"note": ""
+},
+{
+"name": "Abdul El-Sayed",
+"party": "D",
+"note": "",
+"new": true
+}
+],
+"house": [
+{
+"name": "Jack Bergman",
+"party": "R",
+"district": "1"
+},
+{
+"name": "John Moolenaar",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Hillary Scholten",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Sean McCann",
+"party": "D",
+"district": "4",
+"new": true
+},
+{
+"name": "Tim Walberg",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Debbie Dingell",
+"party": "D",
+"district": "6"
+},
+{
+"name": "William Lawrence",
+"party": "D",
+"district": "7",
+"new": true
+},
+{
+"name": "Kristen McDonald Rivet",
+"party": "D",
+"district": "8"
+},
+{
+"name": "Lisa McClain",
+"party": "R",
+"district": "9"
+},
+{
+"name": "Christina Hines",
+"party": "D",
+"district": "10",
+"new": true
+},
+{
+"name": "Jeremy Moss",
+"party": "D",
+"district": "11",
+"new": true
+},
+{
+"name": "Rashida Tlaib",
+"party": "D",
+"district": "12"
+},
+{
+"name": "Donavan McKinney",
+"party": "D",
+"district": "13",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Gary C. Peters",
+"party": "D",
+"office": "Senate"
+},
+{
+"name": "Bill Huizenga",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Haley M. Stevens",
+"party": "D",
+"office": "House"
+},
+{
+"name": "John James",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Shri Thanedar",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Tom Barrett",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Jocelyn Benson",
+"party": "Democratic",
+"pct": 54.6,
+"won": true
+},
+{
+"name": "John James",
+"party": "Republican",
+"pct": 43.7,
+"won": false
+}
+]
+},
+"Minnesota": {
+"abbr": "MN",
+"gov": {
+"name": "Tim Walz",
+"party": "D",
+"since": "2019-01-07",
+"end": "2027 (retiring)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Peggy Flanagan",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Keith Ellison",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Steve Simon",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Amy Klobuchar",
+"party": "D",
+"note": "until January 4, 2027"
+},
+{
+"name": "Kelly Morrison",
+"party": "D",
+"note": "from January 4, 2027",
+"new": true
+},
+{
+"name": "Peggy Flanagan",
+"party": "D",
+"note": "",
+"new": true
+}
+],
+"house": [
+{
+"name": "Jake Johnson",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Matt Little",
+"party": "D",
+"district": "2",
+"new": true
+},
+{
+"name": "Kelly Morrison",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Betty McCollum",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Ilhan Omar",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Tom Emmer",
+"party": "R",
+"district": "6"
+},
+{
+"name": "Michelle Fischbach",
+"party": "R",
+"district": "7"
+},
+{
+"name": "Pete Stauber",
+"party": "R",
+"district": "8"
+}
+],
+"leaving": [
+{
+"name": "Tina Smith",
+"party": "D",
+"office": "Senate"
+},
+{
+"name": "Angie Craig",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Brad Finstad",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Amy Klobuchar",
+"party": "DFL",
+"pct": 55.5,
+"won": true
+},
+{
+"name": "Lisa Demuth",
+"party": "Republican",
+"pct": 42.6,
+"won": false
+},
+{
+"name": "Steven Young",
+"party": "Green",
+"pct": 1.8,
+"won": false
+}
+]
+},
+"Mississippi": {
+"abbr": "MS",
+"gov": {
+"name": "Tate Reeves",
+"party": "R",
+"since": "2020-01-14",
+"end": "2028 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Delbert Hosemann",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Lynn Fitch",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Michael Watson",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Roger Wicker",
+"party": "R",
+"note": ""
+},
+{
+"name": "Scott Colom",
+"party": "D",
+"note": "",
+"new": true
+}
+],
+"house": [
+{
+"name": "Trent Kelly",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Bennie Thompson",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Michael Guest",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Mike Ezell",
+"party": "R",
+"district": "4"
+}
+],
+"leaving": [
+{
+"name": "Cindy Hyde-Smith",
+"party": "R",
+"office": "Senate"
+}
+]
+},
+"Missouri": {
+"abbr": "MO",
+"gov": {
+"name": "Mike Kehoe",
+"party": "R",
+"since": "2025-01-13",
+"end": "2029"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "David Wasinger",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Catherine Hanaway",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Denny Hoskins",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Josh Hawley",
+"party": "R",
+"note": ""
+},
+{
+"name": "Eric Schmitt",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Wesley Bell",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Fred Wellman",
+"party": "D",
+"district": "2",
+"new": true
+},
+{
+"name": "Bob Onder",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Mark Alford",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Emanuel Cleaver",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Chris Stigall",
+"party": "R",
+"district": "6",
+"new": true
+},
+{
+"name": "Eric Burlison",
+"party": "R",
+"district": "7"
+},
+{
+"name": "Jason Smith",
+"party": "R",
+"district": "8"
+}
+],
+"leaving": [
+{
+"name": "Sam Graves",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Ann Wagner",
+"party": "R",
+"office": "House"
+}
+]
+},
+"Montana": {
+"abbr": "MT",
+"gov": {
+"name": "Greg Gianforte",
+"party": "R",
+"since": "2021-01-04",
+"end": "2029 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Kristen Juras",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Austin Knudsen",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Christi Jacobsen",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Tim Sheehy",
+"party": "R",
+"note": ""
+},
+{
+"name": "Kurt Alme",
+"party": "R",
+"note": "",
+"new": true
+}
+],
+"house": [
+{
+"name": "Sam Forstag",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Troy Downing",
+"party": "R",
+"district": "2"
+}
+],
+"leaving": [
+{
+"name": "Steve Daines",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Ryan K. Zinke",
+"party": "R",
+"office": "House"
+}
+]
+},
+"Nebraska": {
+"abbr": "NE",
+"gov": {
+"name": "Jim Pillen",
+"party": "R",
+"since": "2023-01-05",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Joe Kelly",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Mike Hilgers",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Bob Evnen",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Deb Fischer",
+"party": "R",
+"note": ""
+},
+{
+"name": "Pete Ricketts",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Mike Flood",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Denise Powell",
+"party": "D",
+"district": "2",
+"new": true
+},
+{
+"name": "Adrian Smith",
+"party": "R",
+"district": "3"
+}
+],
+"leaving": [
+{
+"name": "Don Bacon",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Jim Pillen",
+"party": "Republican",
+"pct": 50.2,
+"won": true
+},
+{
+"name": "Lynne Walz",
+"party": "Democratic",
+"pct": 42.7,
+"won": false
+}
+]
+},
+"Nevada": {
+"abbr": "NV",
+"gov": {
+"name": "Joe Lombardo",
+"party": "R",
+"since": "2023-01-02",
+"end": "2027 (defeated)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Stavros Anthony",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Aaron Ford",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Cisco Aguilar",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Jacky Rosen",
+"party": "D",
+"note": ""
+},
+{
+"name": "Catherine Cortez Masto",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Dina Titus",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Teresa Benitez-Thompson",
+"party": "D",
+"district": "2",
+"new": true
+},
+{
+"name": "Susie Lee",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Steven Horsford",
+"party": "D",
+"district": "4"
+}
+],
+"leaving": [
+{
+"name": "Mark E. Amodei",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Aaron Ford",
+"party": "Democratic",
+"pct": 51.7,
+"won": true
+},
+{
+"name": "Joe Lombardo",
+"party": "Republican",
+"pct": 43.9,
+"won": false
+}
+]
+},
+"New Hampshire": {
+"abbr": "NH",
+"gov": {
+"name": "Kelly Ayotte",
+"party": "R",
+"since": "2025-01-09",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Attorney general",
+"name": "John Formella",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "David Scanlan",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Chris Pappas",
+"party": "D",
+"note": "",
+"new": true
+},
+{
+"name": "Maggie Hassan",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Stefany Shaheen",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Maggie Goodlander",
+"party": "D",
+"district": "2"
+}
+],
+"leaving": [
+{
+"name": "Jeanne Shaheen",
+"party": "D",
+"office": "Senate"
+},
+{
+"name": "Chris Pappas",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Kelly Ayotte",
+"party": "Republican",
+"pct": 51.4,
+"won": true
+},
+{
+"name": "Cinde Warmington",
+"party": "Democratic",
+"pct": 47.0,
+"won": false
+},
+{
+"name": "Stephen Villee",
+"party": "Libertarian",
+"pct": 1.5,
+"won": false
+}
+]
+},
+"New Jersey": {
+"abbr": "NJ",
+"gov": {
+"name": "Mikie Sherrill",
+"party": "D",
+"since": "2026-01-20",
+"end": "2030"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Shirley Emehelu",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Jennifer Davenport",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Shirley Emehelu",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Andy Kim",
+"party": "D",
+"note": ""
+},
+{
+"name": "Cory Booker",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Donald Norcross",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Zack Mullock",
+"party": "D",
+"district": "2",
+"new": true
+},
+{
+"name": "Herb Conaway",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Chris Smith",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Josh Gottheimer",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Frank Pallone",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Rebecca Bennett",
+"party": "D",
+"district": "7",
+"new": true
+},
+{
+"name": "Rob Menendez",
+"party": "D",
+"district": "8"
+},
+{
+"name": "Nellie Pou",
+"party": "D",
+"district": "9"
+},
+{
+"name": "LaMonica McIver",
+"party": "D",
+"district": "10"
+},
+{
+"name": "Analilia Mejia",
+"party": "D",
+"district": "11"
+},
+{
+"name": "Adam Hamawy",
+"party": "D",
+"district": "12",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Bonnie Watson Coleman",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Jefferson Van Drew",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Thomas H. Kean, Jr.",
+"party": "R",
+"office": "House"
+}
+]
+},
+"New Mexico": {
+"abbr": "NM",
+"gov": {
+"name": "Michelle Lujan Grisham",
+"party": "D",
+"since": "2019-01-01",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Howie Morales",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Raúl Torrez",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Maggie Toulouse Oliver",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Martin Heinrich",
+"party": "D",
+"note": ""
+},
+{
+"name": "Ben Ray Luján",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Melanie Stansbury",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Gabe Vasquez",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Teresa Leger Fernández",
+"party": "D",
+"district": "3"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Deb Haaland",
+"party": "Democratic",
+"pct": 57.4,
+"won": true
+},
+{
+"name": "Gregg Hull",
+"party": "Republican",
+"pct": 42.6,
+"won": false
+}
+]
+},
+"New York": {
+"abbr": "NY",
+"gov": {
+"name": "Kathy Hochul",
+"party": "D",
+"since": "2021-08-24",
+"end": "2026"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Antonio Delgado",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Tish James",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Walter Mosley",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Kirsten Gillibrand",
+"party": "D",
+"note": ""
+},
+{
+"name": "Chuck Schumer",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Nick LaLota",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Andrew Garbarino",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Tom Suozzi",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Laura Gillen",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Gregory Meeks",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Grace Meng",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Claire Valdez",
+"party": "D",
+"district": "7",
+"new": true
+},
+{
+"name": "Hakeem Jeffries",
+"party": "D",
+"district": "8"
+},
+{
+"name": "Yvette Clarke",
+"party": "D",
+"district": "9"
+},
+{
+"name": "Brad Lander",
+"party": "D",
+"district": "10",
+"new": true
+},
+{
+"name": "Nicole Malliotakis",
+"party": "R",
+"district": "11"
+},
+{
+"name": "Micah Lasher",
+"party": "D",
+"district": "12",
+"new": true
+},
+{
+"name": "Darializa Avila Chevalier",
+"party": "D",
+"district": "13",
+"new": true
+},
+{
+"name": "Alexandria Ocasio-Cortez",
+"party": "D",
+"district": "14"
+},
+{
+"name": "Ritchie Torres",
+"party": "D",
+"district": "15"
+},
+{
+"name": "George Latimer",
+"party": "D",
+"district": "16"
+},
+{
+"name": "Cait Conley",
+"party": "D",
+"district": "17",
+"new": true
+},
+{
+"name": "Pat Ryan",
+"party": "D",
+"district": "18"
+},
+{
+"name": "Josh Riley",
+"party": "D",
+"district": "19"
+},
+{
+"name": "Paul Tonko",
+"party": "D",
+"district": "20"
+},
+{
+"name": "Anthony Constantino",
+"party": "R",
+"district": "21",
+"new": true
+},
+{
+"name": "John Mannion",
+"party": "D",
+"district": "22"
+},
+{
+"name": "Nick Langworthy",
+"party": "R",
+"district": "23"
+},
+{
+"name": "Claudia Tenney",
+"party": "R",
+"district": "24"
+},
+{
+"name": "Joseph Morelle",
+"party": "D",
+"district": "25"
+},
+{
+"name": "Tim Kennedy",
+"party": "D",
+"district": "26"
+}
+],
+"leaving": [
+{
+"name": "Jerrold Nadler",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Nydia M. Velázquez",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Elise M. Stefanik",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Adriano Espaillat",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Daniel S. Goldman",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Michael Lawler",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Kathy Hochul",
+"party": "Democratic",
+"pct": 60.2,
+"won": true
+},
+{
+"name": "Bruce Blakeman",
+"party": "Republican",
+"pct": 39.6,
+"won": false
+}
+]
+},
+"North Carolina": {
+"abbr": "NC",
+"gov": {
+"name": "Josh Stein",
+"party": "D",
+"since": "2025-01-01",
+"end": "2029"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Rachel Hunt",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Jeff Jackson",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Elaine Marshall",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Roy Cooper",
+"party": "D",
+"note": "",
+"new": true
+},
+{
+"name": "Ted Budd",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Don Davis",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Deborah Ross",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Raymond Smith Jr.",
+"party": "D",
+"district": "3",
+"new": true
+},
+{
+"name": "Valerie Foushee",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Chuck Hubbard",
+"party": "D",
+"district": "5",
+"new": true
+},
+{
+"name": "Cyril Jefferson",
+"party": "D",
+"district": "6",
+"new": true
+},
+{
+"name": "David Rouzer",
+"party": "R",
+"district": "7"
+},
+{
+"name": "Mark Harris",
+"party": "R",
+"district": "8"
+},
+{
+"name": "Richard Ojeda",
+"party": "D",
+"district": "9",
+"new": true
+},
+{
+"name": "Pat Harrigan",
+"party": "R",
+"district": "10"
+},
+{
+"name": "Jamie Ager",
+"party": "D",
+"district": "11",
+"new": true
+},
+{
+"name": "Alma Adams",
+"party": "D",
+"district": "12"
+},
+{
+"name": "Paul Barringer",
+"party": "D",
+"district": "13",
+"new": true
+},
+{
+"name": "LaKesha Womack",
+"party": "D",
+"district": "14",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Thom Tillis",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Virginia Foxx",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Richard Hudson",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Gregory F. Murphy",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Chuck Edwards",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Addison P. McDowell",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Brad Knott",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Tim Moore",
+"party": "R",
+"office": "House"
+}
+]
+},
+"North Dakota": {
+"abbr": "ND",
+"gov": {
+"name": "Kelly Armstrong",
+"party": "R",
+"since": "2024-12-15",
+"end": "2028"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Michelle Strinden",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Drew Wrigley",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Michael Howe",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Kevin Cramer",
+"party": "R",
+"note": ""
+},
+{
+"name": "John Hoeven",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Julie Fedorchak",
+"party": "R",
+"district": "AL"
+}
+],
+"leaving": []
+},
+"Ohio": {
+"abbr": "OH",
+"gov": {
+"name": "Mike DeWine",
+"party": "R",
+"since": "2019-01-14",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Jim Tressel",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Andy Wilson",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Frank LaRose",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Bernie Moreno",
+"party": "R",
+"note": ""
+},
+{
+"name": "Sherrod Brown",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Greg Landsman",
+"party": "D",
+"district": "1"
+},
+{
+"name": "David Taylor",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Joyce Beatty",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Jim Jordan",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Bob Latta",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Michael Rulli",
+"party": "R",
+"district": "6"
+},
+{
+"name": "Brian Poindexter",
+"party": "D",
+"district": "7",
+"new": true
+},
+{
+"name": "Warren Davidson",
+"party": "R",
+"district": "8"
+},
+{
+"name": "Marcy Kaptur",
+"party": "D",
+"district": "9"
+},
+{
+"name": "Kristina Knickerbocker",
+"party": "D",
+"district": "10",
+"new": true
+},
+{
+"name": "Shontel Brown",
+"party": "D",
+"district": "11"
+},
+{
+"name": "Troy Balderson",
+"party": "R",
+"district": "12"
+},
+{
+"name": "Emilia Sykes",
+"party": "D",
+"district": "13"
+},
+{
+"name": "David Joyce",
+"party": "R",
+"district": "14"
+},
+{
+"name": "Don Leonard",
+"party": "D",
+"district": "15",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Michael R. Turner",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Mike Carey",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Max L. Miller",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Amy Acton",
+"party": "Democratic",
+"pct": 52.6,
+"won": true
+},
+{
+"name": "Vivek Ramaswamy",
+"party": "Republican",
+"pct": 44.1,
+"won": false
+},
+{
+"name": "Donald Kissick",
+"party": "Libertarian",
+"pct": 3.3,
+"won": false
+}
+]
+},
+"Oklahoma": {
+"abbr": "OK",
+"gov": {
+"name": "Kevin Stitt",
+"party": "R",
+"since": "2019-01-14",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Matt Pinnell",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Gentner Drummond",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Benjamin Lepak",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Kevin Hern",
+"party": "R",
+"note": ""
+},
+{
+"name": "James Lankford",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Mark Tedford",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Josh Brecheen",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Frank Lucas",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Tom Cole",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Stephanie Bice",
+"party": "R",
+"district": "5"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Mike Mazzei",
+"party": "Republican",
+"pct": 51.9,
+"won": true
+},
+{
+"name": "Cyndi Munson",
+"party": "Democratic",
+"pct": 45.9,
+"won": false
+}
+]
+},
+"Oregon": {
+"abbr": "OR",
+"gov": {
+"name": "Tina Kotek",
+"party": "D",
+"since": "2023-01-09",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Attorney general",
+"name": "Dan Rayfield",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Tobias Read",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Jeff Merkley",
+"party": "D",
+"note": ""
+},
+{
+"name": "Ron Wyden",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Suzanne Bonamici",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Cliff Bentz",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Maxine Dexter",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Val Hoyle",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Janelle Bynum",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Andrea Salinas",
+"party": "D",
+"district": "6"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Tina Kotek",
+"party": "Democratic",
+"pct": 53.3,
+"won": true
+},
+{
+"name": "Christine Drazan",
+"party": "Republican",
+"pct": 43.6,
+"won": false
+},
+{
+"name": "Brett Smith",
+"party": "Pacific Green",
+"pct": 2.9,
+"won": false
+}
+]
+},
+"Pennsylvania": {
+"abbr": "PA",
+"gov": {
+"name": "Josh Shapiro",
+"party": "D",
+"since": "2023-01-17",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Austin Davis",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Dave Sunday",
+"party": "R"
+},
+{
+"office": "Secretary of the Commonwealth",
+"name": "Al Schmidt",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Dave McCormick",
+"party": "R",
+"note": ""
+},
+{
+"name": "John Fetterman",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Bob Harvie",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Brendan Boyle",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Chris Rabb",
+"party": "D",
+"district": "3",
+"new": true
+},
+{
+"name": "Madeleine Dean",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Mary Gay Scanlon",
+"party": "D",
+"district": "5"
+},
+{
+"name": "Chrissy Houlahan",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Bob Brooks",
+"party": "D",
+"district": "7",
+"new": true
+},
+{
+"name": "Paige Cognetti",
+"party": "D",
+"district": "8",
+"new": true
+},
+{
+"name": "Dan Meuser",
+"party": "R",
+"district": "9"
+},
+{
+"name": "Janelle Stelson",
+"party": "D",
+"district": "10",
+"new": true
+},
+{
+"name": "Lloyd Smucker",
+"party": "R",
+"district": "11"
+},
+{
+"name": "Summer Lee",
+"party": "D",
+"district": "12"
+},
+{
+"name": "John Joyce",
+"party": "R",
+"district": "13"
+},
+{
+"name": "Guy Reschenthaler",
+"party": "R",
+"district": "14"
+},
+{
+"name": "Glenn Thompson",
+"party": "R",
+"district": "15"
+},
+{
+"name": "Mike Kelly",
+"party": "R",
+"district": "16"
+},
+{
+"name": "Chris Deluzio",
+"party": "D",
+"district": "17"
+}
+],
+"leaving": [
+{
+"name": "Scott Perry",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Dwight Evans",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Brian K. Fitzpatrick",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Ryan Mackenzie",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Robert P. Bresnahan, Jr.",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Josh Shapiro",
+"party": "Democratic",
+"pct": 60.6,
+"won": true
+},
+{
+"name": "Stacy Garrity",
+"party": "Republican",
+"pct": 38.1,
+"won": false
+},
+{
+"name": "Ken Krawchuk",
+"party": "Libertarian",
+"pct": 1.3,
+"won": false
+}
+]
+},
+"Rhode Island": {
+"abbr": "RI",
+"gov": {
+"name": "Dan McKee",
+"party": "D",
+"since": "2021-03-02",
+"end": "2027 (defeated)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Sabina Matos",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Peter Neronha",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Gregg Amore",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Sheldon Whitehouse",
+"party": "D",
+"note": ""
+},
+{
+"name": "Jack Reed",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Gabe Amo",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Seth Magaziner",
+"party": "D",
+"district": "2"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Helena Foulkes",
+"party": "Democratic",
+"pct": 57.7,
+"won": true
+},
+{
+"name": "Ken Block",
+"party": "Independent",
+"pct": 27.8,
+"won": false
+},
+{
+"name": "Aaron Guckian",
+"party": "Republican",
+"pct": 13.2,
+"won": false
+}
+]
+},
+"South Carolina": {
+"abbr": "SC",
+"gov": {
+"name": "Henry McMaster",
+"party": "R",
+"since": "2017-01-24",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Pamela Evette",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Alan Wilson",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Mark Hammond",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Annie Andrews",
+"party": "D",
+"note": "",
+"new": true
+},
+{
+"name": "Tim Scott",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Nancy Lacore",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Joe Wilson",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Sheri Biggs",
+"party": "R",
+"district": "3"
+},
+{
+"name": "William Timmons",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Wes Climer",
+"party": "R",
+"district": "5",
+"new": true
+},
+{
+"name": "Jim Clyburn",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Russell Fry",
+"party": "R",
+"district": "7"
+}
+],
+"leaving": [
+{
+"name": "Darline Graham",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Ralph Norman",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Nancy Mace",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Alan Wilson",
+"party": "Republican",
+"pct": 51.6,
+"won": true
+},
+{
+"name": "Jermaine Johnson",
+"party": "Democratic",
+"pct": 47.1,
+"won": false
+}
+]
+},
+"South Dakota": {
+"abbr": "SD",
+"gov": {
+"name": "Larry Rhoden",
+"party": "R",
+"since": "2025-01-25",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Tony Venhuizen",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Marty Jackley",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Monae Johnson",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Mike Rounds",
+"party": "R",
+"note": ""
+},
+{
+"name": "John Thune",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Marty Jackley",
+"party": "R",
+"district": "AL",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Dusty Johnson",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Larry Rhoden",
+"party": "Republican",
+"pct": 63.5,
+"won": true
+},
+{
+"name": "Dan Ahlers",
+"party": "Democratic",
+"pct": 36.5,
+"won": false
+}
+]
+},
+"Tennessee": {
+"abbr": "TN",
+"gov": {
+"name": "Bill Lee",
+"party": "R",
+"since": "2019-01-19",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Randy McNally",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Jonathan Skrmetti",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Tre Hargett",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Marsha Blackburn",
+"party": "R",
+"note": "outgoing"
+},
+{
+"name": "Bill Hagerty",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Diana Harshbarger",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Tim Burchett",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Chuck Fleischmann",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Victoria Broderick",
+"party": "D",
+"district": "4",
+"new": true
+},
+{
+"name": "Charlie Hatcher",
+"party": "R",
+"district": "5",
+"new": true
+},
+{
+"name": "Johnny Garrett",
+"party": "R",
+"district": "6",
+"new": true
+},
+{
+"name": "Matt Van Epps",
+"party": "R",
+"district": "7"
+},
+{
+"name": "David Kustoff",
+"party": "R",
+"district": "8"
+},
+{
+"name": "Brent Taylor",
+"party": "R",
+"district": "9",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Steve Cohen",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Scott DesJarlais",
+"party": "R",
+"office": "House"
+},
+{
+"name": "John W. Rose",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Andrew Ogles",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Marsha Blackburn",
+"party": "Republican",
+"pct": 45.5,
+"won": true
+},
+{
+"name": "Jerri Green",
+"party": "Democratic",
+"pct": 43.0,
+"won": false
+},
+{
+"name": "David Hatley",
+"party": "Independent",
+"pct": 9.3,
+"won": false
+}
+]
+},
+"Texas": {
+"abbr": "TX",
+"gov": {
+"name": "Greg Abbott",
+"party": "R",
+"since": "2015-01-20",
+"end": "2027 (defeated)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Dan Patrick",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Ken Paxton",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Robert Howden",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Ted Cruz",
+"party": "R",
+"note": ""
+},
+{
+"name": "James Talarico",
+"party": "D",
+"note": "",
+"new": true
+}
+],
+"house": [
+{
+"name": "Nathaniel Moran",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Steve Toth",
+"party": "R",
+"district": "2",
+"new": true
+},
+{
+"name": "Keith Self",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Pat Fallon",
+"party": "R",
+"district": "4"
+},
+{
+"name": "Lance Gooden",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Jake Ellzey",
+"party": "R",
+"district": "6"
+},
+{
+"name": "Lizzie Fletcher",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Jessica Hart Steinmann",
+"party": "R",
+"district": "8",
+"new": true
+},
+{
+"name": "Leticia Gutierrez",
+"party": "D",
+"district": "9",
+"new": true
+},
+{
+"name": "Chris Gober",
+"party": "R",
+"district": "10",
+"new": true
+},
+{
+"name": "August Pfluger",
+"party": "R",
+"district": "11"
+},
+{
+"name": "Craig Goldman",
+"party": "R",
+"district": "12"
+},
+{
+"name": "Ronny Jackson",
+"party": "R",
+"district": "13"
+},
+{
+"name": "Randy Weber",
+"party": "R",
+"district": "14"
+},
+{
+"name": "Bobby Pulido",
+"party": "D",
+"district": "15",
+"new": true
+},
+{
+"name": "Veronica Escobar",
+"party": "D",
+"district": "16"
+},
+{
+"name": "Pete Sessions",
+"party": "R",
+"district": "17"
+},
+{
+"name": "Christian Menefee",
+"party": "D",
+"district": "18"
+},
+{
+"name": "Tom Sell",
+"party": "R",
+"district": "19",
+"new": true
+},
+{
+"name": "Joaquin Castro",
+"party": "D",
+"district": "20"
+},
+{
+"name": "Mark Teixeira",
+"party": "R",
+"district": "21",
+"new": true
+},
+{
+"name": "Trever Nehls",
+"party": "R",
+"district": "22"
+},
+{
+"name": "Katy Padilla Stout",
+"party": "D",
+"district": "23",
+"new": true
+},
+{
+"name": "Beth Van Duyne",
+"party": "R",
+"district": "24"
+},
+{
+"name": "Roger Williams",
+"party": "R",
+"district": "25"
+},
+{
+"name": "Brandon Gill",
+"party": "R",
+"district": "26"
+},
+{
+"name": "Michael Cloud",
+"party": "R",
+"district": "27"
+},
+{
+"name": "Henry Cuellar",
+"party": "D",
+"district": "28"
+},
+{
+"name": "Sylvia Garcia",
+"party": "D",
+"district": "29"
+},
+{
+"name": "Frederick Haynes III",
+"party": "D",
+"district": "30",
+"new": true
+},
+{
+"name": "John Carter",
+"party": "R",
+"district": "31"
+},
+{
+"name": "Jace Yarbrough",
+"party": "R",
+"district": "32",
+"new": true
+},
+{
+"name": "Colin Allred",
+"party": "D",
+"district": "33",
+"new": true
+},
+{
+"name": "Vicente Gonzalez",
+"party": "D",
+"district": "34"
+},
+{
+"name": "Johnny Garcia",
+"party": "D",
+"district": "35"
+},
+{
+"name": "Brian Babin",
+"party": "R",
+"district": "36"
+},
+{
+"name": "Greg Casar",
+"party": "D",
+"district": "37"
+},
+{
+"name": "Jon Bonck",
+"party": "R",
+"district": "38",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "John Cornyn",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Lloyd Doggett",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Al Green",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Michael T. McCaul",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Marc A. Veasey",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Jodey C. Arrington",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Dan Crenshaw",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Chip Roy",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Morgan Luttrell",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Monica De La Cruz",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Jasmine Crockett",
+"party": "D",
+"office": "House"
+},
+{
+"name": "Wesley Hunt",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Julie Johnson",
+"party": "D",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Gina Hinojosa",
+"party": "Democratic",
+"pct": 52.8,
+"won": true
+},
+{
+"name": "Greg Abbott",
+"party": "Republican",
+"pct": 45.6,
+"won": false
+},
+{
+"name": "Pat Dixon",
+"party": "Libertarian",
+"pct": 1.5,
+"won": false
+}
+]
+},
+"Utah": {
+"abbr": "UT",
+"gov": {
+"name": "Spencer Cox",
+"party": "R",
+"since": "2021-01-04",
+"end": "2029 (retiring)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Deidre Henderson",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Derek Brown",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "John Curtis",
+"party": "R",
+"note": ""
+},
+{
+"name": "Mike Lee",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Ben McAdams",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Blake Moore",
+"party": "R",
+"district": "2"
+},
+{
+"name": "Celeste Maloy",
+"party": "R",
+"district": "3"
+},
+{
+"name": "Mike Kennedy",
+"party": "R",
+"district": "4"
+}
+],
+"leaving": [
+{
+"name": "Burgess Owens",
+"party": "R",
+"office": "House"
+}
+]
+},
+"Vermont": {
+"abbr": "VT",
+"gov": {
+"name": "Phil Scott",
+"party": "R",
+"since": "2017-01-05",
+"end": "2027"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "John S. Rodgers",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "Charity Clark",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Sarah Copeland-Hanzas",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Bernie Sanders",
+"party": "I",
+"note": ""
+},
+{
+"name": "Peter Welch",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Becca Balint",
+"party": "D",
+"district": "AL"
+}
+],
+"leaving": [],
+"gov2026": [
+{
+"name": "Phil Scott",
+"party": "Republican",
+"pct": 52.4,
+"won": true
+},
+{
+"name": "Amanda Janoo",
+"party": "Democratic",
+"pct": 45.8,
+"won": false
+}
+]
+},
+"Virginia": {
+"abbr": "VA",
+"gov": {
+"name": "Abigail Spanberger",
+"party": "D",
+"since": "2026-01-17",
+"end": "2030 (term limits)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Ghazala Hashmi",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Jay Jones",
+"party": "D"
+},
+{
+"office": "Secretary of the Commonwealth",
+"name": "Candi King",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Tim Kaine",
+"party": "D",
+"note": ""
+},
+{
+"name": "Mark Warner",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Shannon Taylor",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Elaine Luria",
+"party": "D",
+"district": "2",
+"new": true
+},
+{
+"name": "Bobby Scott",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Jennifer McClellan",
+"party": "D",
+"district": "4"
+},
+{
+"name": "John McGuire",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Ben Cline",
+"party": "R",
+"district": "6"
+},
+{
+"name": "Eugene Vindman",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Don Beyer",
+"party": "D",
+"district": "8"
+},
+{
+"name": "Morgan Griffith",
+"party": "R",
+"district": "9"
+},
+{
+"name": "Suhas Subramanyam",
+"party": "D",
+"district": "10"
+},
+{
+"name": "James Walkinshaw",
+"party": "D",
+"district": "11"
+}
+],
+"leaving": [
+{
+"name": "Robert J. Wittman",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Jennifer A. Kiggans",
+"party": "R",
+"office": "House"
+}
+]
+},
+"Washington": {
+"abbr": "WA",
+"gov": {
+"name": "Bob Ferguson",
+"party": "D",
+"since": "2025-01-15",
+"end": "2029"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Denny Heck",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Nick Brown",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Steve Hobbs",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Maria Cantwell",
+"party": "D",
+"note": ""
+},
+{
+"name": "Patty Murray",
+"party": "D",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Suzan DelBene",
+"party": "D",
+"district": "1"
+},
+{
+"name": "Rick Larsen",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Marie Gluesenkamp Perez",
+"party": "D",
+"district": "3"
+},
+{
+"name": "Amanda McKinney",
+"party": "R",
+"district": "4",
+"new": true
+},
+{
+"name": "Michael Baumgartner",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Emily Randall",
+"party": "D",
+"district": "6"
+},
+{
+"name": "Pramila Jayapal",
+"party": "D",
+"district": "7"
+},
+{
+"name": "Kim Schrier",
+"party": "D",
+"district": "8"
+},
+{
+"name": "Adam Smith",
+"party": "D",
+"district": "9"
+},
+{
+"name": "Marilyn Strickland",
+"party": "D",
+"district": "10"
+}
+],
+"leaving": [
+{
+"name": "Dan Newhouse",
+"party": "R",
+"office": "House"
+}
+]
+},
+"West Virginia": {
+"abbr": "WV",
+"gov": {
+"name": "Patrick Morrisey",
+"party": "R",
+"since": "2025-01-13",
+"end": "2029"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Randy Smith",
+"party": "R"
+},
+{
+"office": "Attorney general",
+"name": "JB McCuskey",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Kris Warner",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "Jim Justice",
+"party": "R",
+"note": ""
+},
+{
+"name": "Shelley Moore Capito",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Carol Miller",
+"party": "R",
+"district": "1"
+},
+{
+"name": "Riley Moore",
+"party": "R",
+"district": "2"
+}
+],
+"leaving": []
+},
+"Wisconsin": {
+"abbr": "WI",
+"gov": {
+"name": "Tony Evers",
+"party": "D",
+"since": "2019-01-07",
+"end": "2027 (retiring)"
+},
+"offices": [
+{
+"office": "Lieutenant governor",
+"name": "Sara Rodriguez",
+"party": "D"
+},
+{
+"office": "Attorney general",
+"name": "Josh Kaul",
+"party": "D"
+},
+{
+"office": "Secretary of State",
+"name": "Sarah Godlewski",
+"party": "D"
+}
+],
+"senate": [
+{
+"name": "Tammy Baldwin",
+"party": "D",
+"note": ""
+},
+{
+"name": "Ron Johnson",
+"party": "R",
+"note": ""
+}
+],
+"house": [
+{
+"name": "Mitchell Berman",
+"party": "D",
+"district": "1",
+"new": true
+},
+{
+"name": "Mark Pocan",
+"party": "D",
+"district": "2"
+},
+{
+"name": "Rebecca Cooke",
+"party": "D",
+"district": "3",
+"new": true
+},
+{
+"name": "Gwen Moore",
+"party": "D",
+"district": "4"
+},
+{
+"name": "Scott Fitzgerald",
+"party": "R",
+"district": "5"
+},
+{
+"name": "Glenn Grothman",
+"party": "R",
+"district": "6"
+},
+{
+"name": "Michael Alfonso",
+"party": "R",
+"district": "7",
+"new": true
+},
+{
+"name": "Tony Wied",
+"party": "R",
+"district": "8"
+}
+],
+"leaving": [
+{
+"name": "Bryan Steil",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Thomas P. Tiffany",
+"party": "R",
+"office": "House"
+},
+{
+"name": "Derrick Van Orden",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "David Crowley",
+"party": "Democratic",
+"pct": 53.9,
+"won": true
+},
+{
+"name": "Tom Tiffany",
+"party": "Republican",
+"pct": 45.9,
+"won": false
+}
+]
+},
+"Wyoming": {
+"abbr": "WY",
+"gov": {
+"name": "Mark Gordon",
+"party": "R",
+"since": "2019-01-07",
+"end": "2027 (term limits)"
+},
+"offices": [
+{
+"office": "Attorney general",
+"name": "Keith Kautz",
+"party": "R"
+},
+{
+"office": "Secretary of State",
+"name": "Chuck Gray",
+"party": "R"
+}
+],
+"senate": [
+{
+"name": "John Barrasso",
+"party": "R",
+"note": ""
+},
+{
+"name": "Harriet Hageman",
+"party": "R",
+"note": "",
+"new": true
+}
+],
+"house": [
+{
+"name": "Chuck Gray",
+"party": "R",
+"district": "AL",
+"new": true
+}
+],
+"leaving": [
+{
+"name": "Cynthia M. Lummis",
+"party": "R",
+"office": "Senate"
+},
+{
+"name": "Harriet M. Hageman",
+"party": "R",
+"office": "House"
+}
+],
+"gov2026": [
+{
+"name": "Eric Barlow",
+"party": "Republican",
+"pct": 68.1,
+"won": true
+},
+{
+"name": "Rebecca Bextel",
+"party": "Constitution",
+"pct": 16.7,
+"won": false
+},
+{
+"name": "Kenneth Casner",
+"party": "Democratic",
+"pct": 14.6,
+"won": false
+}
+]
+}
+}
